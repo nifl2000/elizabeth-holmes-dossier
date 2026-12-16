@@ -5,6 +5,7 @@ Statische GitHub-Pages-Veröffentlichung des Dossiers über Elizabeth Holmes, Th
 ## Inhalt
 
 - `index.html` – Dossier mit Podcast-Player, Quellen und Endnoten
+- `player/index.html` – eigenständige Player-Seite mit Kapitel-Navigation, Tempo, Teilen und KI-Hinweis
 - `elizabeth-holmes-podcast.mp3` – Podcast-Folge (24:00 Min., 192 kbps, 33 MB)
 - `elizabeth-holmes-dossier.pdf` – Druckfassung (A4, 16 Seiten)
 - `podcast-sprechertext.txt` – Sprechertext mit Audio-Tags
