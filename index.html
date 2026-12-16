@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#13213d">
+<title>Die Erfinderin ihrer selbst – Elizabeth Holmes, Theranos und die Akten</title>
+<meta name="description" content="Elizabeth Holmes hat ihre Geschichte immer wieder neu erzählt. Die Akten erzählen eine andere – und sie ist komplizierter als die Legende von der Betrügerin oder vom Opfer. Ein Aktenessay mit Quellen, Zeitleiste und Faktenchecks.">
+<meta name="ai-generated" content="true">
+<meta name="ai-voice" content="ElevenLabs Eleven v4">
+<meta name="ai-disclosure" content="KI-Stimme: Die Podcast-Folge wurde mit einer KI-generierten Stimme gesprochen. Transparenzhinweis nach Art. 50 Abs. 4 EU AI Act (VO (EU) 2024/1689).">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Die Erfinderin ihrer selbst – Elizabeth Holmes und die Akten">
+<meta property="og:description" content="Ein Aktenessay über Mission, Inszenierung, Lügen und die Frage, was von Elizabeth Holmes bleibt. Stand: 16. Dezember 2026.">
+<meta property="og:locale" content="de_DE">
+<style>
+/* ---------- Design tokens ---------- */
+:root{
+  --bg:#f6f2e9;
+  --bg-2:#ece4d5;
+  --paper:#fffdf8;
+  --card:#fffdf9;
+  --ink:#18160f;
+  --muted:#6a6253;
+  --line:#e2d8c6;
+  --line-strong:#c9bca3;
+  --accent:#a3211d;
+  --accent-2:#c84737;
+  --accent-soft:#f7e6e1;
+  --gold:#b07c22;
+  --gold-soft:#f7efdb;
+  --navy:#13213d;
+  --navy-2:#0b1428;
+  --ok:#1d6a49;
+  --ok-soft:#e8f2ec;
+  --warn:#94620a;
+  --warn-soft:#f9f0dd;
+  --bad:#8a2420;
+  --bad-soft:#f8e6e3;
+  --shadow-sm:0 1px 2px rgba(25,20,10,.05),0 4px 14px rgba(25,20,10,.05);
+  --shadow:0 2px 4px rgba(25,20,10,.05),0 18px 40px rgba(25,20,10,.10);
+  --radius:16px;
+  --maxw:760px;
+  --widew:1040px;
+  --font-body:"Charter","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --font-head:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+html[data-theme="dark"]{
+  --bg:#100f0c;
+  --bg-2:#181611;
+  --paper:#1c1a15;
+  --card:#1d1b16;
+  --ink:#f1ebde;
+  --muted:#b0a795;
+  --line:#302c24;
+  --line-strong:#4b4437;
+  --accent:#ff7568;
+  --accent-2:#ff9a8c;
+  --accent-soft:#2e1917;
+  --gold:#e2b35f;
+  --gold-soft:#2a2316;
+  --navy:#0b1220;
+  --navy-2:#070b14;
+  --ok:#7ac9a2;
+  --ok-soft:#16261e;
+  --warn:#e3b45e;
+  --warn-soft:#2a2316;
+  --bad:#f08a80;
+  --bad-soft:#2d1816;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.28);
+  --shadow:0 2px 4px rgba(0,0,0,.4),0 18px 40px rgba(0,0,0,.42);
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip;max-width:100%}
+body{max-width:100%;margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:clamp(1.03rem,0.96rem + 0.3vw,1.16rem);line-height:1.72;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+*,*::before,*::after{box-sizing:border-box}
+::selection{background:var(--gold);color:#fff}
+a{color:var(--accent);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+img,svg{max-width:100%;display:block}
+button{font:inherit}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:.7rem 1rem;z-index:1000}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- Topbar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  padding:.55rem clamp(.8rem,3vw,1.5rem);
+  padding-top:max(.55rem,env(safe-area-inset-top));
+  background:#15130f;color:#f5efe2;border-bottom:1px solid rgba(255,255,255,.08);
+  box-shadow:0 2px 18px rgba(0,0,0,.18);
+}
+.brand{display:flex;align-items:center;gap:.65rem;flex:1 1 auto;min-width:0;overflow:hidden;font-family:var(--font-head)}
+.brand-mark{width:1.7rem;height:1.7rem;flex:0 0 auto;border-radius:50%;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.72rem;letter-spacing:.04em;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.brand-text{flex:1 1 auto;min-width:0;font-size:.8rem;font-weight:650;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#f5efe2}
+.tools{display:flex;align-items:center;gap:.35rem;flex:0 0 auto}
+.tool{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);
+  color:#f5efe2;border-radius:999px;padding:.44rem .7rem;cursor:pointer;
+  font-family:var(--font-head);font-size:.76rem;font-weight:650;line-height:1;letter-spacing:.01em;
+  transition:background .15s,border-color .15s,transform .1s;
+}
+.tool:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.26)}
+.tool:active{transform:translateY(1px)}
+.tool:focus-visible{outline-color:#f0c36a}
+.tool svg{width:1rem;height:1rem}
+.tool .label{display:none}
+@media (min-width:760px){.tool .label{display:inline}.tool{padding:.46rem .85rem}}
+@media (max-width:460px){
+  .topbar{gap:.4rem;padding-left:.7rem;padding-right:.7rem}
+  .tool{padding:.42rem .5rem}
+  .brand-mark{width:1.5rem;height:1.5rem;font-size:.66rem}
+  .brand-text{font-size:.74rem}
+}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:rgba(255,255,255,.08);overflow:hidden}
+.progress .bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent-2),#f0c36a);transition:width .08s linear}
+
+/* ---------- Layout ---------- */
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.wide{width:min(100% - 2rem,var(--widew));margin-inline:auto}
+main{padding-bottom:0}
+section{scroll-margin-top:4.6rem}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 520px at 88% -12%, rgba(200,71,55,.42), transparent 62%),
+    radial-gradient(700px 520px at -8% 112%, rgba(176,124,34,.26), transparent 62%),
+    linear-gradient(158deg, var(--navy) 0%, var(--navy-2) 100%);
+  color:#f6f1e4;
+  padding:clamp(2.8rem,7vw,5.4rem) 0 clamp(4.6rem,9vw,6.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-130px;top:-150px;width:440px;height:440px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.10);
+  box-shadow:0 0 0 60px rgba(255,255,255,.035),0 0 0 140px rgba(255,255,255,.02);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1}
+.kicker{
+  display:inline-flex;align-items:center;gap:.65rem;margin:0 0 1.2rem;
+  font-family:var(--font-head);font-size:.74rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase;color:#f0c36a;
+}
+.kicker::before{content:"";width:2.1rem;height:2px;background:#f0c36a}
+h1{
+  margin:0 0 1.25rem;font-family:var(--font-body);font-weight:700;color:#fffdf6;
+  font-size:clamp(2.55rem,1.4rem + 5.2vw,4.9rem);line-height:.98;letter-spacing:-.03em;
+  max-width:16ch;text-wrap:balance;
+}
+.deck{
+  margin:0 0 1.6rem;font-size:clamp(1.12rem,1rem + .6vw,1.42rem);line-height:1.5;color:#d9d3c5;
+  max-width:44em;text-wrap:pretty;
+}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;font-family:var(--font-head);font-size:.77rem}
+.chip{
+  display:inline-flex;align-items:center;gap:.38rem;border:1px solid rgba(255,255,255,.17);background:rgba(255,255,255,.07);
+  color:#e8e1d3;border-radius:999px;padding:.36rem .75rem;line-height:1.25;white-space:nowrap;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+.chip strong{color:#fff;font-weight:700}
+
+/* ---------- TL;DR ---------- */
+.tldr{
+  margin:2rem 0 0;padding:1.45rem 1.55rem 1.25rem;background:var(--card);
+  border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:6px 18px 18px 6px;box-shadow:var(--shadow);
+  position:relative;
+}
+.tldr h2{
+  margin:0 0 .75rem;font-family:var(--font-head);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  border:0;padding:0;display:flex;align-items:center;gap:.55rem;line-height:1.2;
+}
+.tldr h2::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.tldr p{margin:0 0 .72rem;font-size:.99em;line-height:1.68}
+.tldr p:last-child{margin-bottom:0}
+.tldr strong{font-weight:700}
+
+/* ---------- Stats ---------- */
+.stats{
+  position:relative;z-index:2;margin-top:calc(-1 * clamp(2.4rem,5vw,3.4rem));
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-top:3px solid var(--stat-c,var(--accent));border-radius:14px;
+  padding:1.1rem 1.15rem 1rem;display:flex;flex-direction:column;gap:.3rem;min-height:128px;
+  box-shadow:var(--shadow-sm);
+}
+.stat:nth-child(1){--stat-c:var(--accent)}
+.stat:nth-child(2){--stat-c:var(--gold)}
+.stat:nth-child(3){--stat-c:var(--navy)}
+.stat:nth-child(4){--stat-c:var(--accent)}
+.stat:nth-child(5){--stat-c:var(--gold)}
+.stat:nth-child(6){--stat-c:var(--navy)}
+html[data-theme="dark"] .stat:nth-child(3),
+html[data-theme="dark"] .stat:nth-child(6){--stat-c:#9db4e0}
+.stat b{font-family:var(--font-head);font-size:clamp(1.42rem,1.1rem + .9vw,1.95rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--stat-c,var(--ink));white-space:nowrap}
+.stat span{font-family:var(--font-head);font-size:.76rem;line-height:1.4;color:var(--muted)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.stat{min-height:112px;padding:.95rem 1rem .85rem}}
+@media (max-width:360px){.stats{grid-template-columns:1fr}}
+
+/* ---------- TOC ---------- */
+.toc{margin:2rem auto 2.6rem}
+.toc-box{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:1.15rem 0 1.25rem}
+.toc h2{margin:0 0 .8rem;font-family:var(--font-head);font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);border:0;padding:0;display:flex;align-items:center;gap:.6rem}
+.toc h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.08rem 1.6rem;counter-reset:toc}
+.toc li{counter-increment:toc}
+.toc a{
+  display:flex;gap:.6rem;align-items:baseline;padding:.48rem .55rem;border-radius:8px;text-decoration:none;
+  font-family:var(--font-head);font-size:.85rem;line-height:1.35;color:var(--ink);transition:background .12s,color .12s;
+}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-variant-numeric:tabular-nums;font-size:.7rem;color:var(--gold);font-weight:800;flex:0 0 auto;letter-spacing:.03em}
+.toc a:hover{background:var(--bg-2)}
+.toc a.active{background:var(--accent);color:#fff;font-weight:650}
+.toc a.active::before{color:rgba(255,255,255,.75)}
+@media (max-width:620px){.toc ol{grid-template-columns:1fr}}
+
+/* ---------- Typography ---------- */
+h2{
+  margin:3.2rem 0 1.05rem;padding-top:1.3rem;border-top:1px solid var(--line);
+  font-family:var(--font-body);font-weight:700;
+  font-size:clamp(1.55rem,1.22rem + 1.25vw,2.15rem);line-height:1.14;letter-spacing:-.015em;text-wrap:balance;
+  display:flex;align-items:flex-start;gap:.7rem;
+}
+h2 .num{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:2.35rem;height:2rem;padding:0 .45rem;
+  margin-top:.12em;border-radius:8px;background:var(--accent);color:#fff;
+  font-family:var(--font-head);font-size:.8rem;font-weight:800;letter-spacing:.05em;line-height:1;
+}
+h3{margin:1.9rem 0 .55rem;font-family:var(--font-head);font-weight:800;font-size:1.02rem;letter-spacing:.005em;line-height:1.35}
+p{margin:0 0 1.08rem;text-wrap:pretty;hyphens:auto}
+.lead{font-size:1.14em;line-height:1.62}
+#s1 .lead::first-letter{
+  float:left;font-family:var(--font-body);font-weight:700;font-size:4.35em;line-height:.78;
+  padding:.04em .09em 0 0;color:var(--accent);
+}
+p strong,h2 strong,h3 strong{font-weight:700}
+ul,ol{margin:0 0 1.1rem;padding-left:1.25rem}
+li{margin:0 0 .48rem}
+hr{border:0;height:1px;background:var(--line);margin:2.4rem 0}
+
+.fn{
+  display:inline-block;font-family:var(--font-head);font-size:.64em;font-weight:800;line-height:1;
+  vertical-align:super;text-decoration:none;padding:.08em .24em;margin:0 .04em;color:var(--accent);
+  background:var(--accent-soft);border-radius:4px;
+}
+.fn:hover{background:var(--accent);color:#fff;text-decoration:none}
+
+/* ---------- Pull quote ---------- */
+.pull{
+  position:relative;margin:2.1rem 0;padding:1.35rem 1.5rem 1.2rem 2.5rem;
+  background:linear-gradient(135deg,var(--card),var(--bg-2));border:1px solid var(--line);border-left:6px solid var(--accent);
+  border-radius:6px 16px 16px 6px;box-shadow:var(--shadow-sm);
+  font-size:clamp(1.18rem,1.05rem + .55vw,1.42rem);line-height:1.44;font-style:italic;color:var(--ink);
+}
+.pull::before{content:"E";position:absolute;left:.55rem;top:.15rem;font-family:var(--font-body);font-size:3.2rem;line-height:1;color:var(--accent);opacity:.3}
+.pull cite{display:block;margin-top:.65rem;font-family:var(--font-head);font-style:normal;font-size:.75rem;letter-spacing:.03em;color:var(--muted)}
+
+/* ---------- Boxes ---------- */
+.box{
+  margin:1.5rem 0;padding:1.15rem 1.3rem 1rem;border-radius:16px;border:1px solid var(--line);background:var(--card);
+  border-top:4px solid var(--muted);box-shadow:var(--shadow-sm);
+}
+.box .tag{display:inline-flex;align-items:center;border-radius:999px;margin:0 0 .6rem;padding:.2rem .62rem;font-family:var(--font-head);font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;line-height:1.3}
+.box p:last-child{margin-bottom:0}
+.box ul{margin-bottom:0}
+.box li{margin-bottom:.4rem}
+.box.belegt{border-top-color:var(--ok);background:var(--ok-soft)}
+.box.belegt .tag{background:var(--ok)}
+.box.umstritten{border-top-color:var(--warn);background:var(--warn-soft)}
+.box.umstritten .tag{background:var(--warn)}
+.box.nicht{border-top-color:var(--bad);background:var(--bad-soft)}
+.box.nicht .tag{background:var(--bad)}
+.box.note{border-top-color:var(--gold);background:var(--gold-soft)}
+.box.note .tag{background:var(--gold)}
+
+/* ---------- Proof cards ---------- */
+.proofs{display:grid;gap:.9rem;margin:1.5rem 0 1.9rem}
+.proof{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.25rem 1rem;
+  display:grid;grid-template-columns:2.5rem 1fr;gap:.15rem .85rem;box-shadow:var(--shadow-sm);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.proof:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.proof > *:not(.n){grid-column:2}
+.proof .n{
+  grid-column:1;grid-row:1 / span 4;width:2.5rem;height:2.5rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#fff;
+  display:grid;place-items:center;font-family:var(--font-head);font-weight:800;font-size:.95rem;font-variant-numeric:tabular-nums;
+  box-shadow:0 6px 14px rgba(163,33,29,.22);
+}
+.proof h3{margin:.12rem 0 .35rem;font-family:var(--font-head);font-size:1.06rem;font-weight:800;line-height:1.28}
+.proof p{margin:0 0 .38rem;font-size:.96em}
+.proof .lbl{display:inline-block;font-family:var(--font-head);font-size:.63rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:.1rem .4rem;margin-right:.4rem;vertical-align:.06em}
+.proof .src{font-family:var(--font-head);font-size:.73rem;color:var(--muted);line-height:1.45;border-top:1px dashed var(--line);padding-top:.55rem;margin-top:.45rem}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:1.5rem 0 1.8rem;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.52rem;top:.5rem;bottom:.6rem;width:2px;background:linear-gradient(var(--accent),var(--gold));opacity:.45}
+.timeline li{position:relative;padding:0 0 1.2rem 2.15rem;margin:0}
+.timeline li::before{content:"";position:absolute;left:.04rem;top:.36rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--paper);border:3px solid var(--accent);box-shadow:0 0 0 3px var(--bg)}
+.timeline li.key::before{background:var(--accent)}
+.timeline time{display:inline-block;font-family:var(--font-head);font-size:.67rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:.15rem .5rem;border-radius:5px;margin-bottom:.35rem;line-height:1.3}
+.timeline p{margin:0;font-size:.97em;line-height:1.6}
+
+/* ---------- Endnotes ---------- */
+.sources{margin:2.6rem 0 1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow-sm);overflow:hidden}
+.sources summary{
+  cursor:pointer;list-style:none;padding:1.05rem 1.3rem;font-family:var(--font-head);font-weight:750;font-size:.93rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary::after{content:"+";font-size:1.35rem;font-weight:400;color:var(--accent);line-height:1}
+.sources[open] summary::after{content:"–"}
+.sources summary:hover{background:var(--bg-2)}
+.endnotes{margin:0;padding:.25rem 1.3rem 1rem 2.7rem;font-family:var(--font-head);font-size:.79rem;line-height:1.52;color:var(--muted);border-top:1px solid var(--line)}
+.endnotes li{padding:.42rem 0;margin:0;border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.endnotes li:last-child{border-bottom:0}
+.endnotes li:target{background:var(--gold-soft);border-radius:4px}
+.endnotes a{color:var(--ink);word-break:break-word}
+.endnotes .u{display:block;color:var(--accent);font-family:var(--font-mono);font-size:.7rem;word-break:break-all;text-decoration:none;margin-top:.1rem}
+.endnotes .u:hover{text-decoration:underline}
+
+/* ---------- Footer / To-top / Toast ---------- */
+.footer{margin-top:3.4rem;padding:2rem 0 2.4rem;background:var(--navy);color:#cfc7b6;font-family:var(--font-head);font-size:.78rem;line-height:1.6}
+html[data-theme="dark"] .footer{background:#0a0f1b;border-top:1px solid var(--line)}
+.footer p{margin:0 0 .5rem}
+.footer strong{color:#fff}
+.to-top{
+  position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--accent);color:#fff;
+  box-shadow:0 10px 24px rgba(163,33,29,.35);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .2s,transform .2s,background .15s;
+}
+.to-top:hover{background:var(--accent-2)}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top svg{width:1.15rem;height:1.15rem}
+.toast{
+  position:fixed;left:50%;bottom:max(1.2rem,env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:80;
+  background:var(--navy);color:#fff;font-family:var(--font-head);font-size:.82rem;font-weight:650;
+  padding:.7rem 1.05rem;border-radius:999px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:calc(100% - 2rem);text-align:center;
+}
+html[data-theme="dark"] .toast{background:#f1ebde;color:#18160f}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+
+/* ---------- Podcast player ---------- */
+a.chip{text-decoration:none}
+.chip-ai{border-color:rgba(240,195,106,.55);background:rgba(240,195,106,.12);color:#f7e2b5}
+.chip-ai strong{color:#fff2cf}
+.podcast{margin:2.2rem auto 0}
+.player{
+  background:linear-gradient(135deg,var(--card),var(--bg-2));border:1px solid var(--line);border-left:6px solid var(--accent);
+  border-radius:6px 18px 18px 6px;box-shadow:var(--shadow);padding:1.3rem 1.4rem 1.25rem;
+}
+.player-badge-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:.7rem}
+.ai-badge{
+  display:inline-flex;align-items:center;background:var(--accent);color:#fff;border-radius:4px;padding:.24rem .6rem;
+  font-family:var(--font-head);font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;
+}
+.ai-note{font-family:var(--font-head);font-size:.7rem;color:var(--muted);letter-spacing:.02em;line-height:1.35}
+.player h2{margin:0 0 .25rem;padding:0;border:0;font-family:var(--font-head);font-size:clamp(1.25rem,1.05rem + .7vw,1.55rem);font-weight:800;letter-spacing:-.015em;line-height:1.2;display:block;color:var(--ink)}
+.player-title{font-family:var(--font-head);font-weight:650;font-size:.95rem;margin:0 0 .25rem;line-height:1.4}
+.player-meta{font-family:var(--font-head);font-size:.75rem;color:var(--muted);margin:0 0 .8rem}
+audio.audio{width:100%;height:54px;margin:.1rem 0 .85rem;display:block;border-radius:8px}
+.player-disclosure{font-size:.93em;line-height:1.62;margin:0 0 .95rem;color:var(--ink)}
+.player-links{display:flex;flex-wrap:wrap;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;
+  padding:.52rem .95rem;font-family:var(--font-head);font-size:.77rem;font-weight:700;line-height:1.2;letter-spacing:.01em;
+  transition:background .15s,transform .1s;border:1px solid var(--accent);
+}
+.btn:hover{background:var(--accent-2);border-color:var(--accent-2);text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-2);border-color:var(--line-strong);color:var(--ink)}
+@media print{ #podcast{display:none !important} }
+
+/* ---------- Print ---------- */
+@page{size:A4;margin:17mm 15mm}
+@media print{
+  :root{--bg:#fff;--paper:#fff;--card:#fff;--ink:#000;--muted:#444;--line:#bbb;--line-strong:#888;--accent:#7a1515;--accent-2:#7a1515;--gold:#8a6a1a;--accent-soft:#f5eeee;--ok-soft:#eef5f0;--warn-soft:#faf3e6;--bad-soft:#f7eeee;--gold-soft:#faf5e8;--navy:#fff;--shadow:none;--shadow-sm:none}
+  html[data-theme="dark"]{--bg:#fff;--paper:#fff;--card:#fff;--ink:#000;--muted:#444;--line:#bbb;--accent:#7a1515;--gold:#8a6a1a}
+  body{font-size:10.5pt;line-height:1.48;background:#fff;color:#000}
+  .topbar,.toc,.to-top,.toast,.footer,.tldr .no-print{display:none !important}
+  .wrap,.wide{width:100%;max-width:none}
+  .hero{background:#fff !important;color:#000 !important;padding:0 0 1rem;border-bottom:1px solid #ccc}
+  .hero::after{display:none}
+  .hero .kicker{color:#7a1515}
+  .hero .kicker::before{background:#7a1515}
+  .hero h1{color:#000;font-size:30pt}
+  .hero .deck{color:#222}
+  .hero .chip{border-color:#999;color:#000;background:#fff}
+  .hero .chip strong{color:#000}
+  h2{font-size:16pt;margin-top:1.6rem;break-after:avoid;padding-top:.8rem}
+  h3{break-after:avoid}
+  .tldr,.box,.proof,.stat,.sources,.pull{break-inside:avoid}
+  .stats{margin-top:1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:6pt}
+  .stat{min-height:0;padding:8pt;border-color:#ccc}
+  .stat b{color:#000;font-size:15pt}
+  .stat span{color:#333}
+  .proofs{display:block}
+  .proof{display:block;position:relative;padding:9pt 11pt 8pt 40pt;margin:0 0 7pt;break-inside:avoid;box-shadow:none}
+  .proof .n{position:absolute;left:11pt;top:9pt;width:21pt;height:21pt;font-size:8.5pt;background:#7a1515;box-shadow:none}
+  .proof h3{margin-top:0}
+  .proof .src{font-size:7.4pt}
+  .proof .lbl{background:transparent;padding:0;margin-right:.25em;color:#000}
+  .pull{background:#faf6ee !important;padding:10pt 12pt 8pt 22pt}
+  .pull::before{display:none}
+  .tldr{border:1px solid #ccc;border-left:4px solid #7a1515;padding:10pt 12pt}
+  .table-wrap{overflow:visible}
+  table{min-width:0;font-size:8.5pt}
+  a{color:#000;text-decoration:none}
+  .fn{color:#000;background:transparent;padding:0}
+  .sources{display:block}
+  .endnotes{font-size:8pt;color:#222}
+  .endnotes .u{color:#333}
+  .endnotes li{border-color:#ddd}
+  section{scroll-margin-top:0}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#artikel">Zum Artikel springen</a>
+
+<header class="topbar" role="banner">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">EH</span>
+    <span class="brand-text">Die Erfinderin ihrer selbst</span>
+  </div>
+  <div class="tools" role="toolbar" aria-label="Dokument-Werkzeuge">
+    <button class="tool" id="themeBtn" type="button" aria-label="Farbschema wechseln" title="Hell/Dunkel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.4 4.4l1.6 1.6M18 18l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.4 19.6L6 18M18 6l1.6-1.6"/></svg>
+      <span class="label">Hell/Dunkel</span>
+    </button>
+    <button class="tool" id="shareBtn" type="button" aria-label="Dokument teilen" title="Teilen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2"/></svg>
+      <span class="label">Teilen</span>
+    </button>
+    <button class="tool" id="copyBtn" type="button" aria-label="Artikeltext kopieren" title="Text kopieren">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></svg>
+      <span class="label">Kopieren</span>
+    </button>
+    <button class="tool" id="printBtn" type="button" aria-label="Drucken oder als PDF speichern" title="Drucken / PDF">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3.5h10V8"/><rect x="4" y="8" width="16" height="8.5" rx="2"/><path d="M7 14.5h10v6H7z"/><circle cx="17" cy="11.2" r=".7" fill="currentColor" stroke="none"/></svg>
+      <span class="label">Druck / PDF</span>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"><div class="bar" id="progressBar"></div></div>
+</header>
+
+<main id="artikel">
+<article>
+
+  <header class="hero"><div class="wrap hero-inner">
+    <p class="kicker">Lange Recherche · Aktenessay</p>
+    <h1>Die Erfinderin ihrer selbst</h1>
+    <p class="deck">Elizabeth Holmes hat ihre Geschichte immer wieder neu erzählt. Die Akten erzählen eine andere – und sie ist komplizierter als die Legende von der Betrügerin oder vom Opfer.</p>
+    <div class="hero-meta">
+      <span class="chip"><strong>Stand</strong> 16.12.2026</span>
+      <span class="chip"><strong>Lesezeit</strong> ca. 18 Min.</span>
+      <span class="chip"><strong>Quellen</strong> Gericht, Behörden, Presse</span>
+      <span class="chip"><strong>Vollständig</strong> 63 Endnoten</span>
+      <span class="chip"><strong>Akte</strong> 5:18-cr-00258-EJD</span>
+      <a class="chip chip-ai" href="#podcast"><strong>KI-Stimme</strong> Podcast anhören</a>
+    </div>
+  </div>
+  </header>
+
+  <div class="wide">
+    <div class="stats" aria-label="Schlüsselzahlen">
+      <div class="stat"><b>12</b><span>Assays liefen jemals auf dem Edison – von 300 entwickelten</span></div>
+      <div class="stat"><b>1</b><span>Test pro Probe, ein Gerät pro Durchlauf</span></div>
+      <div class="stat"><b>9&nbsp;Mrd.&nbsp;$</b><span>Bewertung 2014 – 2016 auf 800 Mio. $ herabgesetzt</span></div>
+      <div class="stat"><b>4</b><span>Schuldsprüche: 1 Verschwörung, 3 Wire Fraud (Investoren)</span></div>
+      <div class="stat"><b>452&nbsp;Mio.&nbsp;$</b><span>Restitution, gesamtschuldnerisch mit Balwani</span></div>
+      <div class="stat"><b>22.2.2030</b><span>BOP-Prognose; Halbwegsheim ab 23.8.2027</span></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="tldr" aria-labelledby="tldr-h">
+      <h2 id="tldr-h">Das Wichtigste in 60 Sekunden</h2>
+      <p><strong>Gerichtlich belegt:</strong> Holmes täuschte Investoren über Technologie, Finanzen, Partnerschaften und Militäreinsatz. Die Jury verurteilte sie 2022 in vier von zwölf Anklagepunkten; von den Patientenvorwürfen wurde sie freigesprochen. 2025 bestätigte der Ninth Circuit das Urteil, 2026 wurde die Strafe von 135 auf 123 Monate reduziert.</p>
+      <p><strong>Die Technologie war kein reiner Schwindel – aber das Versprechen war es:</strong> Ein einzelner HSV-1-Test war FDA-geprüft; auf dem Edison liefen insgesamt zwölf Assays, ein Test pro Probe. Der Großteil des Menüs lief auf Fremdgeräten.</p>
+      <p><strong>Ihre Sichtweise:</strong> Sie sagt, ihre Worte seien „semantically misinterpreted“ worden, das Gerät sei „not a scam device“ – und sie habe an die Mission geglaubt. Das Gericht hielt diese Erzählung für nicht glaubwürdig, soweit es die Investorentäuschung betrifft.</p>
+      <p><strong>Stand heute:</strong> Haft in Bryan/Texas, Release-Prognose 22.2.2030, Halbwegsheim ab 23.8.2027, Gnadengesuch „pending“. Der Film <em>You Can See Everything</em> gibt 2026 ihrer Selbstdarstellung eine neue Bühne – nicht die Fakten.</p>
+    </section>
+  </div>
+
+  <section class="podcast wrap" id="podcast" aria-labelledby="podcast-h">
+    <div class="player">
+      <div class="player-badge-row">
+        <span class="ai-badge">KI-Stimme</span>
+        <span class="ai-note">Transparenzhinweis nach Art. 50 Abs. 4 EU AI Act · VO (EU) 2024/1689</span>
+      </div>
+      <h2 id="podcast-h">Podcast zur Recherche</h2>
+      <p class="player-title">„Die Erfinderin ihrer selbst“ – Elizabeth Holmes und die Akten</p>
+      <p class="player-meta">24:00 Minuten · Deutsch · MP3, 192 kbps · 33 MB · mit gesprochenem KI-Hinweis am Anfang</p>
+      <audio class="audio" controls preload="metadata" src="elizabeth-holmes-podcast.mp3">
+        Dein Browser unterstützt kein Audio. <a href="elizabeth-holmes-podcast.mp3">MP3 herunterladen</a>.
+      </audio>
+      <p class="player-disclosure"><strong>KI-Stimme:</strong> Diese Folge wurde mit einer <strong>KI-generierten Stimme</strong> gesprochen (ElevenLabs, Modell Eleven v4, Stimme „Mary K. – Clear &amp; Captivating“). Der Text wurde redaktionell erstellt und geprüft. Die Aufnahme beginnt mit einem gesprochenen KI-Hinweis; die MP3-Datei trägt zusätzlich KI-Kennzeichnungen in den ID3-Metadaten. Rechtsgrundlage des Transparenzhinweises: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" rel="noopener" target="_blank">Verordnung (EU) 2024/1689 (EU AI Act), Art. 50</a>.</p>
+      <div class="player-links">
+        <a class="btn" href="elizabeth-holmes-podcast.mp3" download>MP3 herunterladen</a>
+        <a class="btn btn-ghost" href="elizabeth-holmes-dossier.pdf">Dossier als PDF</a>
+        <a class="btn btn-ghost" href="podcast-sprechertext.txt">Sprechertext</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="toc wrap" aria-label="Inhaltsverzeichnis">
+    <div class="toc-box">
+      <h2>Inhalt</h2>
+      <ol>
+        <li><a href="#podcast">Podcast: KI-Stimme &amp; Audio</a></li>
+        <li><a href="#s1">„It is not a scam device“</a></li>
+        <li><a href="#s2">Die Missionarin</a></li>
+        <li><a href="#s3">Die Erfinderin ihrer selbst</a></li>
+        <li><a href="#s4">Die Kontrolleurin</a></li>
+        <li><a href="#s5">Die Lügen, die vor Gericht blieben</a></li>
+        <li><a href="#s6">Vision, Selbsttäuschung, Kalkül</a></li>
+        <li><a href="#s7">Die Angeklagte</a></li>
+        <li><a href="#s8">Das Opfer und die Komplizin</a></li>
+        <li><a href="#s9">Die Medien und das Narrativ</a></li>
+        <li><a href="#s10">Die zweite Erfindung: 2025/2026</a></li>
+        <li><a href="#s11">Was von ihr bleibt</a></li>
+        <li><a href="#s12">Kommentar: Wie man sie lesen sollte</a></li>
+        <li><a href="#quellen">Quellen und Endnoten</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <div class="wrap">
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2><span class="num">01</span>„It is not a scam device“</h2>
+      <p class="lead">Es ist einer der Sätze, die von dem Film <em>You Can See Everything</em> bleiben. Elizabeth Holmes, 41, spricht in die Kamera und sagt: „It is not a scam device.“ Auf die Frage, ob sie jemals gelogen habe, antwortet sie: „I don’t think so.“ Sie habe niemanden täuschen wollen; was ihr vorgeworfen werde, sei eine Frage der Semantik: Ihre Worte seien „semantically misinterpreted“ worden.<sup><a class="fn" href="#q1">1</a></sup></p>
+      <p>Der Film, den Nathan Fielder und Lance Oppenheim für A24 drehten, ist kein Urteil. Er ist eine Begegnung: Holmes und ihr Partner Billy Evans hatten das Filmteam eingeladen, 34 Tage vor ihrem Haftantritt im April 2023, in ein gemietetes Strandhaus nach Del Mar. Der Film zeigt eine Frau, die ihre Geschichte nicht verleugnet, sondern neu fasst. Und er zeigt einen Zuschauer, der nicht weiß, ob er einer Aufrichtigen oder der „most manipulative person that’s ever lived“ zusieht.<sup><a class="fn" href="#q2">2</a></sup></p>
+      <p>Die Antwort auf diese Frage steht nicht im Film. Sie steht in den Akten. Und sie ist komplizierter als beide Bilder, die sich daraus ableiten lassen: das Bild der von Anfang an planenden Betrügerin und das Bild der verfolgten Visionärin.</p>
+      <p>Die Akten zeigen eine <strong>hochbegabte, kontrollierte, missionarische Persönlichkeit</strong> mit einem starken Bedürfnis, die eigene Identität zu erfinden – und mit der Fähigkeit, diese Erfindung an jede Umgebung anzupassen. Sie zeigen eine Frau, die für eine Sache alles gab und dabei die Grenze zwischen „Vision verkaufen“ und „Tatsachen lügen“ Schritt für Schritt überschritt. Und sie zeigen, dass sie weder ein Dämon noch ein Opfer ist, sondern etwas Schwierigeres: eine kluge Frau, die ihre eigene Erzählung so sehr liebte, dass sie die Realität dagegen eintauschte.</p>
+      <p>Wer sie verstehen will, muss ihren Selbstauskünften zuhören – aber sie als <strong>Daten über ihren Deutungsrahmen</strong> lesen, nicht als Beweise. Und dann die Handlungen, Dokumente und Muster prüfen. Genau das hat die Jury getan.</p>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2><span class="num">02</span>Die Missionarin</h2>
+      <p>Beginnen wir am Anfang, im Jahr 2003. Elizabeth Holmes ist 19, Studentin für Chemical Engineering in Stanford, als sie ein Unternehmen gründet, das zunächst „Real-Time Cures“ heißt und später in „Theranos“ umbenannt wird – ein Kunstwort aus „therapy“ und „diagnosis“.<sup><a class="fn" href="#q3">3</a></sup></p>
+      <p>Die Gründungserzählung, die sie und ihre Familie verbreiten, ist eine Geschichte von Bestimmung: Mit neun habe sie ihrem Vater geschrieben, sie wolle „etwas Neues entdecken, etwas, das die Menschheit nicht für möglich hielt“. Ihre Familie verehrte den erfinderischen Urgroßvater und den Reichtum der Fleischmann-Yeast-Dynastie. Mit siebzehn zeichnete sie eine Zeitmaschine, mit neun las sie „Moby Dick“; „I was probably, definitely, not normal“, sagte sie dem <em>New Yorker</em>.<sup><a class="fn" href="#q4">4</a></sup></p>
+      <p>Eine andere Geschichte, die sie später erzählte, ist die vom Onkel, der an Krebs starb: Bei TEDMED 2014 schilderte sie, wie die Krankheit „all of a sudden“ ins Gehirn und in die Knochen ging und sie sich nicht verabschieden konnte. John Carreyrou recherchierte später, dass der Onkel – Ron Dietz, der Ehemann ihrer Tante – <strong>18 Monate vor diesem Vortrag</strong> starb, also lange nach der Theranos-Gründung, und dass Holmes ihm nicht nahestand. Die Geschichte ist eine Selbstlegitimation, die chronologisch nicht trägt.<sup><a class="fn" href="#q5">5</a></sup></p>
+      <p>Belegt ist eine andere Motivation: Holmes sagte, sie habe Angst vor Nadeln gehabt und sei als Kind bei Blutabnahmen ohnmächtig geworden. „I definitely am afraid of needles. It’s the only thing that actually scares me“, sagte sie <em>Wired</em> 2014. Ob das echte Angst oder eine nützliche Erzählung war, lässt sich nicht überprüfen – aber es ist der Kern ihres Versprechens: Bluttest ohne Spritze, aus wenigen Tropfen, für alle, überall. „My own life’s work in building Theranos is to redefine the paradigm of diagnosis away from one in which people have to present with a symptom … to one in which every person, no matter how much money they have or where they live, has access to actionable health information at the time it matters“, sagte sie.<sup><a class="fn" href="#q6">6</a></sup></p>
+      <p>Ihre Mission war real – und sie war total. „We see a world in which no one ever has to say, ‘If only I’d known sooner.’ A world in which no one ever has to say goodbye too soon“, sagte sie 2014. Es ist die Sprache einer Gründerin, aber auch die Sprache einer Predigerin.<sup><a class="fn" href="#q7">7</a></sup></p>
+      <p>Ein Detail, das gern übersehen wird: Ihr erstes Patent war nicht der Edison. Die Provisional-Anmeldung vom 11. September 2003 – wenige Tage nach ihrem 19. Geburtstag – betraf ein tragbares Gerät zur Wirkstoffabgabe und Analytüberwachung; als Erfinder sind <strong>Elizabeth A. Holmes, Shaunak Roy, John Howard und Chengwang Wang</strong> genannt. Sie war also nicht die einsame Erfinderin, als die sie inszeniert wurde.<sup><a class="fn" href="#q8">8</a></sup></p>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2><span class="num">03</span>Die Erfinderin ihrer selbst</h2>
+      <p>Zur Mission gehörte von Anfang an eine zweite Erfindung: Elizabeth Holmes, die Person.</p>
+      <p>Sie trat in schwarzem Rollkragenpullover auf, ließ ein Bildschirmfoto von Steve Jobs in ihrem Büro aufhängen, kleidete sich wie er und sprach auf Bühnen mit einer tiefen Stimme. Der <em>New Yorker</em> beschrieb sie 2014 so: „In conversation, Holmes speaks in a near-whisper; onstage, her voice drops an octave and takes on a formal instructional cadence.“<sup><a class="fn" href="#q9">9</a></sup> Ein Mitarbeiter sagte später, sie habe die Stimme nach der Gründung bewusst abgesenkt; ihre Familie hielt dagegen, die tiefe Stimme sei echt.<sup><a class="fn" href="#q10">10</a></sup></p>
+      <p>Erst 2023, in einem Interview mit der <em>New York Times</em>, sprach Holmes plötzlich mit ihrer natürlichen, höheren Stimme und nannte sich „Liz“. Sie räumte ein, dass die Persona <strong>nicht authentisch</strong> gewesen sei: „I believed it would be how I would be good at business and taken seriously and not taken as a little girl or a girl who didn’t have good technical ideas. Maybe people picked up on that not being authentic, since it wasn’t.“ Und: „They’re not playing me. They’re playing a character I created.“<sup><a class="fn" href="#q11">11</a></sup></p>
+      <p>Der zweite Satz ist umstritten: Holmes und Evans bestreiten, dass sie ihn gesagt hat; die NYT-Autorin Amy Chozick steht dazu.<sup><a class="fn" href="#q12">12</a></sup> Der erste Satz ist der Schlüssel. Er zeigt, dass Holmes ihre Persona als <strong>Überlebensstrategie</strong> in einer männlich dominierten Tech-Welt begriff. Die damalige <em>Wired</em>-Redakteurin Caitlin Roper sagte 2026, man habe sie als Frau anders motiviert als einen Mann: „If she had not been a woman, I would have been less motivated.“<sup><a class="fn" href="#q13">13</a></sup></p>
+      <p>Das ist keine Entschuldigung, aber eine Erklärung: Holmes baute sich eine Identität, weil sie glaubte, die wahre Elizabeth würde nicht ernst genommen. Sie wurde zur „female reincarnation of the tech bro“, wie die Kulturwissenschaftlerin Kate Kenny und Kollegen 2026 schrieben – und nach dem Absturz zur „seductress“, die Männer „lured“ und „wooed“ habe. Beide Bilder sind Projektionen eines Umfelds, das eine junge, blonde, blauäugige Frau als Business-Ikone brauchte.<sup><a class="fn" href="#q14">14</a></sup></p>
+      <p>Dass Holmes diese Projektion bediente, ist belegt. Dass sie daran glaubte, ist ihre eigene Aussage.</p>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2><span class="num">04</span>Die Kontrolleurin</h2>
+      <p>Theranos war von Anfang an ein Geheimnisunternehmen. „Trade secrets“ war das Wort, mit dem Holmes erklärte, warum sie Investoren und Walgreens nicht sagte, dass die meisten Tests auf <strong>Fremdgeräten</strong> liefen.<sup><a class="fn" href="#q15">15</a></sup> Das Unternehmen ließ Mitarbeiter Vertraulichkeitserklärungen unterschreiben, drohte mit Klagen und engagierte Anwälte, die Journalisten und Whistleblower unter Druck setzten. Der Anwalt David Boies saß zeitweise im Board und führte die Verteidigung gegen die Presse. Rupert Murdoch – Großinvestor und damaliger Eigentümer von News Corp, zu dem das <em>Wall Street Journal</em> gehört – lehnte Holmes’ Bitte ab, die Story zu stoppen.<sup><a class="fn" href="#q16">16</a></sup></p>
+      <p>In dieser Kultur gab es keine echte interne Opposition. Der Board war mit ehemaligen Ministern und Generälen besetzt – George Shultz, Henry Kissinger, William Perry, Sam Nunn, James Mattis, Gary Roughead, Richard Kovacevich, Riley Bechtel –, aber ohne labormedizinische Kompetenz. Die <em>Fortune</em> schrieb 2015, der Board sei „für seine regulatorischen und gouvernementalen Verbindungen zusammengestellt, nicht für das Verständnis des Unternehmens oder seiner Technologie“; die <em>New York Times</em> sprach von „bemerkenswert wenig Expertise im medizinischen Testwesen“.<sup><a class="fn" href="#q17">17</a></sup></p>
+      <p>Holmes wählte die Mächtigen, nicht die Sachkundigen. Das war nicht nur Naivität; es war eine <strong>Governance-Strategie</strong>: Wer die Welt regiert, regiert auch einen Aufsichtsrat.</p>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <h2><span class="num">05</span>Die Lügen, die vor Gericht blieben</h2>
+      <p>Der Kern des Falls lässt sich in einem Satz zusammenfassen: Holmes wusste, dass das versprochene System nicht existierte, und verschwieg es – nicht als einmalige Panne, sondern als System.</p>
+      <p>Der Ninth Circuit hat die Betrugsvorwürfe in sieben Kategorien zusammengefasst: technologische Leistungsfähigkeit, Finanzen, Demonstrationen, Walgreens-Partnerschaft, Militäreinsatz, Nutzung von Fremdgeräten und Pharma-Validierung.<sup><a class="fn" href="#q18">18</a></sup></p>
+
+      <div class="proofs">
+        <div class="proof">
+          <div class="n" aria-hidden="true">1</div>
+          <h3>Die Technik</h3>
+          <p><span class="lbl">Behauptung</span>„Mehr als 200“ Tests aus wenigen Tropfen Blut.</p>
+          <p><span class="lbl">Befund</span>Auf dem Edison liefen <strong>insgesamt zwölf Assays</strong> – ein Test pro Probe; 300 Assays waren entwickelt, aber nie auf dem Edison eingesetzt. Der Großteil des Menüs lief auf modifizierten Siemens-Geräten oder extern. Holmes räumte im Prozess ein, dass das „3.5“-Gerät nur zwölf klinische Tests konnte – und dass sie es Investoren nicht sagte, weil es Geschäftsgeheimnisse seien.<sup><a class="fn" href="#q19">19</a></sup></p>
+          <p class="src">Beleg: Ninth Circuit 2025, S. 9–10; SEC-Klage; Zeugen Cheung/Rosendorff; Trial Day 42.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">2</div>
+          <h3>Die Finanzen</h3>
+          <p><span class="lbl">Behauptung</span>100 Mio. $ Umsatz 2014, rund 1 Mrd. $ für 2015; 230 Mio. $ Gewinnprojektion; 200 Mio. $ DoD-Umsatz.</p>
+          <p><span class="lbl">Befund</span>Tatsächlich 2014 „little more than $100,000“ Umsatz; 2012/13 kein Umsatz, 57 und 92 Mio. $ Verlust; November 2013 nur 15 Mio. $ Cash bei 1–2 Mio. $ Wochenverbrauch; 2015 IRS-Gesamteinkommen 1.944.948 $.<sup><a class="fn" href="#q20">20</a></sup></p>
+          <p class="src">Beleg: SEC-Klage ¶83–89; Ninth Circuit 2025, S. 12–13.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">3</div>
+          <h3>Die Demonstrationen</h3>
+          <p><span class="lbl">Behauptung</span>Bei Investorenbesuchen lief die Blutprobe auf Edison oder miniLab.</p>
+          <p><span class="lbl">Befund</span>Das Gerät lief ein <strong>„null protocol“</strong>, während die Proben heimlich auf Fremdgeräten analysiert wurden.<sup><a class="fn" href="#q21">21</a></sup></p>
+          <p class="src">Beleg: Ninth Circuit 2025, S. 12; Zeuge Daniel Edlin.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">4</div>
+          <h3>Walgreens</h3>
+          <p><span class="lbl">Behauptung</span>Die Partnerschaft expandiere; 900 Standorte 2015.</p>
+          <p><span class="lbl">Befund</span>Rund <strong>40 Wellness Center</strong>, Partnerschaft schrumpfte; Walgreens-Vertreter sagte das Gegenteil aus. Holmes auf die Frage nach 900 Standorten: „I don’t remember that.“<sup><a class="fn" href="#q22">22</a></sup></p>
+          <p class="src">Beleg: Ninth Circuit 2025, S. 13–14; Trial Day 42; Walgreens-PR 12.6.2016.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">5</div>
+          <h3>Das Militär</h3>
+          <p><span class="lbl">Behauptung</span>Einsatz auf dem Schlachtfeld und auf Medevac-Hubschraubern; „a lot of work for special operations command in the context of missions in remote areas“.</p>
+          <p><span class="lbl">Befund</span>Nie im Feld, nie auf Medevac, nie bei Soldaten (Mattis). Nur Brandstudie und drei Verträge über insgesamt ca. 300.000 $.<sup><a class="fn" href="#q23">23</a></sup></p>
+          <p class="src">Beleg: Ninth Circuit 2025, S. 13; SEC-Klage ¶65–68; Mattis-Aussage.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">6</div>
+          <h3>Die Pharma-Validierung</h3>
+          <p><span class="lbl">Behauptung</span>Pfizer, GSK und Schering-Plough hätten die Technologie „independent and technical validation“ bestätigt; 10 von 15 großen Pharmafirmen hätten validiert.</p>
+          <p><span class="lbl">Befund</span>Holmes klebte die Logos persönlich auf Berichte, die Theranos selbst geschrieben hatte. Die Firmen validierten nicht und genehmigten die Logos nicht. Holmes räumte es ein: „I wish I hadn’t done that.“<sup><a class="fn" href="#q24">24</a></sup></p>
+          <p class="src">Beleg: Ninth Circuit 2025, S. 14; CNBC 23.11.2021; SEC-Klage ¶51.</p>
+        </div>
+        <div class="proof">
+          <div class="n" aria-hidden="true">7</div>
+          <h3>Die Fremdgeräte</h3>
+          <p><span class="lbl">Behauptung</span>„We have never used commercially available lab equipment for finger-stick based tests.“ (WSJDLive, 21.10.2015)</p>
+          <p><span class="lbl">Befund</span>Seit 2013 liefen Tests auch und überwiegend auf modifizierten Siemens-Geräten und Standardgeräten. Vor Gericht: „Correct. We bought analyzers from third parties.“<sup><a class="fn" href="#q25">25</a></sup></p>
+          <p class="src">Beleg: WSJDLive 21.10.2015; Trial Day 42; Ninth Circuit 2025, S. 11–12.</p>
+        </div>
+      </div>
+
+      <div class="pull">„This is a fraud case where an exciting venture went forward with great expectations and hope only to be dashed by untruth, misrepresentations, hubris, and plain lies.“<cite>Richter Edward Davila, 18. November 2022<sup><a class="fn" href="#q27">27</a></sup></cite></div>
+
+      <p>Die Jury verurteilte sie am 3. Januar 2022 in vier Counts – einer Verschwörung und drei Fällen von Wire Fraud gegen Investoren: Brian Grossman, Lisa Peterson und Daniel Mosley. Von den vier Patientenvorwürfen wurde sie <strong>freigesprochen</strong>.<sup><a class="fn" href="#q26">26</a></sup> Das ist wichtig: Die Lüge, die das Gericht ihr nachwies, betraf nicht die individuellen Bluttestergebnisse – es betraf die <strong>Investoren</strong> und die Frage, ob sie wusste, dass das Versprechen falsch war.</p>
+      <p>Richter Davila sagte bei der Strafzumessung außerdem: „We know from the testimony of 29 witnesses, was not working. It didn’t work.“</p>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2><span class="num">06</span>Vision, Selbsttäuschung, Kalkül</h2>
+      <p>War Holmes von Anfang an eine Betrügerin? Die Akten sprechen dagegen, dass sie 2003 geplant hatte, Investoren zu täuschen. Es gab einen realen technischen Kern: zwölf Edison-Assays, ein FDA-geprüfter HSV-1-Test (K143236, 2. Juli 2015; CLIA-Waiver 15. Juli 2015), frühe GSK-Feasibility-Daten.<sup><a class="fn" href="#q28">28</a></sup></p>
+      <p>Carreyrou selbst schrieb, es sei „unlikely that Holmes set out initially to defraud investors and to cause risk to patients“; wahrscheinlicher sei, dass sie eine Vision hatte und irgendwann begann, „to cut corners“.<sup><a class="fn" href="#q29">29</a></sup></p>
+      <p>Aber die Akten sprechen auch dagegen, dass es nur Selbsttäuschung war. Die Pharma-Logos, das „null protocol“, die Vertuschung der 12 Tests, die Geheimhaltung der Balwani-Beziehung, die Anweisung, das Testmenü nicht zu offenbaren – das sind zu konkrete, zu instrumentelle Handlungen für eine reine Selbsttäuschung.</p>
+      <p>Das plausibelste Modell ist ein <strong>Hybrid</strong>: echte Anfangsüberzeugung, hoher Druck von Geld, Partnern und Zeit, schrittweise Grenzüberschreitung, Internalisierung des Narrativs – und an entscheidenden Punkten bewusste Täuschung. Die Jury glaubte, dass Holmes <strong>an ihre Vision glaubte</strong>; ihr Urteil besagt, dass sie die <strong>Falschheit konkreter gegenwärtiger Behauptungen</strong> kannte. Beides kann gleichzeitig wahr sein.<sup><a class="fn" href="#q30">30</a></sup></p>
+      <p>Der forensische Psychologe Barry Rosenfeld sagte 2026, er würde aus einer Dokumentation nie eine Diagnose stellen. Er hält Holmes für „exceptionally manipulative“, ihr Lügen sei „goal-directed“; er sieht Züge auf dem narzisstischen Spektrum, aber nicht die Kernmerkmale einer Psychopathie. Das ist eine Expertenmeinung, keine Diagnose – und sie passt zu dem Modell: <strong>kein Wahnsinn, kein reiner Kalkül, sondern eine kontrollierte, missionarische Frau, die ihre eigene Erzählung zur Realität erklärte.</strong><sup><a class="fn" href="#q31">31</a></sup></p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+      <h2><span class="num">07</span>Die Angeklagte</h2>
+      <p>Im Prozess saß Holmes sieben Tage im Zeugenstand. In den drei Tagen ihres Kreuzverhörs fielen 48-mal „I don’t know“, 32-mal „I don’t remember“ und 46-mal „I’m not sure“ – in 3.130 Antworten. Die Jury bewertete ihre Glaubwürdigkeit mit 2 von 4; Juror Wayne Kaatz nannte ihre Aussage „largely non credible“. Zugleich sagte er: „She still believes in it, and we still believe she believes in it.“<sup><a class="fn" href="#q32">32</a></sup></p>
+      <p>Das ist das präziseste Urteil über Holmes’ Innenleben, das wir haben: Die Jury glaubte ihr die Überzeugung – und verurteilte sie wegen der Täuschung.</p>
+      <p>Die Strafe: 135 Monate, drei Jahre supervised release, keine Geldstrafe; 452.047.268 $ Restitution, gesamtschuldnerisch mit Balwani.<sup><a class="fn" href="#q33">33</a></sup> Das Gericht rechnete für die Strafzumessung mit einem Verlust von 120.146.247 $ – nicht mit der Restitution. Die Restitution umfasst zwölf Investoren plus Walgreens (40 Mio. $) und Safeway (14,5 Mio. $).<sup><a class="fn" href="#q34">34</a></sup></p>
+      <p>Der Ninth Circuit bestätigte am 24. Februar 2025 Verurteilung, Strafe und Restitution.<sup><a class="fn" href="#q35">35</a></sup> Am 26. März 2026 reduzierte Richter Davila die Strafe auf 123 Monate – nach einer rückwirkenden Leitlinienänderung für Ersttäter, mit der Feststellung, dass keine erhebliche finanzielle Härte der Anleger nachgewiesen sei. Zugleich schrieb er, die Milderung verringere „the enormity of Holmes’s crimes“ nicht.<sup><a class="fn" href="#q36">36</a></sup></p>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+      <h2><span class="num">08</span>Das Opfer und die Komplizin</h2>
+      <p>Die schwierigste Figur in dieser Geschichte ist Sunny Balwani, Holmes’ ehemaliger Partner und COO.</p>
+      <p>Sie lernten sich 2002 in Peking kennen, sie 18, er 37 und verheiratet. Die Beziehung wurde geheim gehalten; Balwani trat 2009 offiziell in die Firma ein. Holmes sagte 2021 aus, Balwani habe sie emotional und sexuell missbraucht, sie kontrolliert und ihr gesagt, sie solle „die alte Elizabeth töten“ und eine „neue Elizabeth“ werden. Balwani bestreitet das „kategorisch“.<sup><a class="fn" href="#q37">37</a></sup></p>
+      <p>Die Jury glaubte ihre Missbrauchsschilderung mehrheitlich, hielt sie aber für rechtlich irrelevant; eine Jurorin sprach von einem „sympathy ploy“. Holmes selbst sagte ausdrücklich, Balwani habe sie <strong>nicht gezwungen</strong>, die falschen Aussagen zu machen. Das Gericht stellte fest, die beiden hätten als „co-equals“ gehandelt.<sup><a class="fn" href="#q38">38</a></sup></p>
+      <p>Balwani wurde in <strong>allen zwölf Anklagepunkten</strong> schuldig gesprochen – einschließlich der Patientenvorwürfe – und zu 155 Monaten verurteilt; der Supreme Court lehnte seine Certiorari-Petition am 5. Oktober 2026 ab.<sup><a class="fn" href="#q39">39</a></sup> Die These, er sei der „eigentliche Kopf“ gewesen und Holmes nur sein Opfer, trägt das Urteil nicht. Die These, sie sei die alleinige Strippenzieherin gewesen, ebenfalls nicht. Es war eine Doppelspitze mit unterschiedlicher rechtlicher Verantwortung.</p>
+    </section>
+
+    <!-- 9 -->
+    <section id="s9">
+      <h2><span class="num">09</span>Die Medien und das Narrativ</h2>
+      <p>Die Geschichte von Holmes ist auch eine Geschichte der Medien. 2014 feierte die <em>Fortune</em> sie auf dem Cover als „This CEO is out for blood“; <em>Wired</em>, <em>Forbes</em>, <em>Inc.</em> und der <em>New Yorker</em> porträtierten sie als Ausnahmetalent. Die <em>Fortune</em> schrieb über „mehr als 200“ Tests, „all without the need for a syringe“ – ein Satz, den der Autor Roger Parloff im Dezember 2015 in „How Theranos Misled Me“ als „whopping false statement“ bezeichnete.<sup><a class="fn" href="#q40">40</a></sup></p>
+      <p>Frühe Zweifel gab es: John Ioannidis wies im Februar 2015 in <em>JAMA</em> auf das Fehlen peer-reviewter Daten hin („stealth research“); Eleftherios Diamandis schrieb im Mai 2015 in <em>CCLM</em>, die meisten Theranos-Behauptungen seien übertrieben; die JCI-Studie von März 2016 zeigte signifikante Unterschiede zwischen Theranos und Quest/LabCorp.<sup><a class="fn" href="#q41">41</a></sup> Die Fachwelt zweifelte früher als die Lifestyle- und Business-Presse.</p>
+      <p>Die Formel vom „größten Betrug in der Geschichte des Silicon-Valley-Booms“ stammt von <em>60 Minutes</em> (Mai 2018). Sie ist eine Medienzuspitzung; juristisch wurde Holmes nur in vier von zwölf Counts schuldig gesprochen, alle zum Investorenbetrug.<sup><a class="fn" href="#q42">42</a></sup></p>
+      <p>Die genderte Diskussion ist komplex. US-Statistiken zeigen, dass Frauen im Schnitt kürzere Freiheitsstrafen erhalten als Männer; eine WSJ-Analyse von White-Collar-Fällen kam auf etwa die Hälfte der Männerstrafe. Im selben Fall erhielt Balwani 155 Monate, Holmes 135.<sup><a class="fn" href="#q43">43</a></sup> Zugleich belegen Forschungen, dass Holmes’ Aufstieg und Fall von vergeschlechtlichten Narrativen strukturiert wurden: erst die „female Steve Jobs“, dann die „seductress“.<sup><a class="fn" href="#q44">44</a></sup> Ein sexistisches Strafmaß ist nicht belegt; vergeschlechtlichte Medienbilder sind es.</p>
+    </section>
+
+    <!-- 10 -->
+    <section id="s10">
+      <h2><span class="num">10</span>Die zweite Erfindung: 2025/2026</h2>
+      <p>Im Februar 2025 gab Holmes der <em>People</em> ihr erstes Interview aus der Haft. Sie sagte: „It’s been hell and torture to be here.“ „I refused to plead guilty to crimes I did not commit. Theranos failed. But failure is not fraud.“ Und: „I truly did not think I would ever be convicted or found guilty.“<sup><a class="fn" href="#q45">45</a></sup></p>
+      <p>Sie beschrieb ihren Haftalltag: 31 Cent pro Stunde als Reentry Clerk, Law Clerk, Französischunterricht, einmal pro Woche kognitive Verhaltenstherapie wegen PTSD. Sie schrieb einen Gesetzentwurf „American Freedom Act“ und hält an ihrer Unschuld fest.<sup><a class="fn" href="#q46">46</a></sup></p>
+      <p>Ihr X-Account wird von Billy Evans mit Login und Vollmacht betrieben; seit dem 27. September 2026 kennzeichnet der Account Posts, die von Holmes selbst stammen sollen, mit „-EAH“. Die Inhalte reichen von „The truth will set you free“ bis zu pro-Trump-Posts und dem Vorwurf der „weaponization of our justice system“.<sup><a class="fn" href="#q47">47</a></sup></p>
+      <p>Evans gründete 2022 das Bluttest-Startup <strong>Haemanthus</strong> (Raman-Spektroskopie, KI, zunächst Veterinärmedizin), das bis zu 20 Mio. $ einsammelte, aber kein Produkt und keine veröffentlichte Validierung vorzuweisen hat. Die Firma sagt, Holmes habe „zero involvement“; NPR und die NYT berichteten, sie berate ihn aus der Haft; im Strafminderungsverfahren verwies die Regierung darauf; Evans selbst nennt die Firma im Film „Theranos 2.0“.<sup><a class="fn" href="#q48">48</a></sup></p>
+      <p>Rechtlich ist die Lage klar: Holmes befindet sich weiterhin in Haft; die BOP-Prognose lautet <strong>22. Februar 2030</strong>; die Verlegung ins Halbwegsheim Austin Transitional Center ist für <strong>23. August 2027</strong> genehmigt. Ihr Gnadengesuch (Clemency Case C335361, Commutation of Sentence) ist seit 2025 „pending“; eine Entscheidung ist bis Dezember 2026 nicht dokumentiert. Die HHS-OIG-Exclusion über 90 Jahre wurde im Januar 2026 bestätigt.<sup><a class="fn" href="#q49">49</a></sup></p>
+      <p>Der Film <em>You Can See Everything</em> spielte bis Dezember 2026 mehr als 130 Mio. $ ein und wurde zum Medienphänomen.<sup><a class="fn" href="#q50">50</a></sup> Er gibt Holmes erstmals seit Jahren wieder eine Bühne – nicht als Angeklagte, sondern als Erzählerin ihrer eigenen Geschichte.</p>
+    </section>
+
+    <!-- 11 -->
+    <section id="s11">
+      <h2><span class="num">11</span>Was von ihr bleibt</h2>
+
+      <div class="box belegt">
+        <span class="tag">Belegt</span>
+        <ul>
+          <li>Holmes hat bei Investoren in sieben Bereichen wissentlich getäuscht; die Verurteilung in vier Counts ist rechtskräftig.<sup><a class="fn" href="#q51">51</a></sup></li>
+          <li>Sie wusste, dass der Edison nur zwölf Assays konnte, und verschwieg es.<sup><a class="fn" href="#q52">52</a></sup></li>
+          <li>Sie hat Pharma-Logos gefälscht und das eingeräumt.<sup><a class="fn" href="#q53">53</a></sup></li>
+          <li>Sie wurde von den Patientenvorwürfen freigesprochen; Balwani wurde in allen Punkten schuldig gesprochen.<sup><a class="fn" href="#q54">54</a></sup></li>
+          <li>Sie hat nie eigene Theranos-Aktien verkauft; das Motiv war nicht reine Geldgier.<sup><a class="fn" href="#q55">55</a></sup></li>
+          <li>Ihre Haftstrafe wurde 2026 von 135 auf 123 Monate reduziert; Release-Prognose 22. Februar 2030; Halbwegsheim 2027; Gnadengesuch pending.<sup><a class="fn" href="#q56">56</a></sup></li>
+        </ul>
+      </div>
+
+      <div class="box umstritten">
+        <span class="tag">Umstritten</span>
+        <ul>
+          <li>Ob sie ihre eigenen Lügen glaubte; die Jury glaubte an ihre Überzeugung, nicht an ihre Unschuld.<sup><a class="fn" href="#q57">57</a></sup></li>
+          <li>Ob Balwani sie missbrauchte; die Jury glaubte ihr teilweise, Balwani bestreitet, gerichtlich festgestellt ist es nicht.<sup><a class="fn" href="#q58">58</a></sup></li>
+          <li>Ob sie stärker bestraft wurde, weil sie eine Frau ist; die Daten sprechen dagegen, die Medienbilder dafür.<sup><a class="fn" href="#q59">59</a></sup></li>
+          <li>Ob sie heute Reue empfindet oder eine neue Strategie fährt; der Film lässt beides offen.<sup><a class="fn" href="#q60">60</a></sup></li>
+        </ul>
+      </div>
+
+      <div class="box nicht">
+        <span class="tag">Nicht belegt</span>
+        <ul>
+          <li>Die Krebs-/Onkel-Geschichte als Gründungsmotiv.<sup><a class="fn" href="#q61">61</a></sup></li>
+          <li>„900 Mio. $ Vermögen“, „4,7 Mrd. $“, „Walmart-Ablehnung“, „NASA-Partnerschaft“, „Safeway-Investition“, „Kongressanhörung 16.10.2015“, „9 Mio. $ bei Auflösung“, „QC-Läufe gelöscht“, „Siemens-Ergebnisse umgeschrieben“, „K070989“, „Clinical Chemistry 2015“, „FDA-Warning-Letter“, „2,07 $ Durchschnittspreis“.<sup><a class="fn" href="#q62">62</a></sup></li>
+          <li>Eine Diagnose wie „Psychopathin“ oder „Narzisstin“.<sup><a class="fn" href="#q63">63</a></sup></li>
+        </ul>
+      </div>
+
+      <h3>Zeitleiste</h3>
+      <ol class="timeline">
+        <li><time>2003</time><p>Gründung von „Real-Time Cures“ in Palo Alto; erstes Patent (Provisional) mit vier Erfindern.</p></li>
+        <li><time>2004</time><p>Studienabbruch in Stanford; Incorporation als Theranos.</p></li>
+        <li><time>2009</time><p>Sunny Balwani wird President/COO; die Beziehung bleibt geheim.</p></li>
+        <li><time>2013</time><p>Walgreens-Partnerschaft; Launch in Palo Alto und Phoenix.</p></li>
+        <li class="key"><time>2014</time><p>Bewertung 9 Mrd. $; Forbes schätzt Holmes’ Vermögen auf 4,5 Mrd. $; Fortune-Cover.</p></li>
+        <li class="key"><time>15.10.2015</time><p>WSJ-Enthüllung von John Carreyrou; Theranos weist alles zurück.</p></li>
+        <li><time>Januar 2016</time><p>CMS stellt „immediate jeopardy“ fest; fünf Condition-Level-Defizite.</p></li>
+        <li><time>Mai/Juni 2016</time><p>Balwani geht; Theranos erklärt Edison-Ergebnisse 2014/15 für ungültig; Walgreens beendet Partnerschaft.</p></li>
+        <li><time>1.6.2016</time><p>Forbes setzt Holmes’ Vermögen auf „nothing“.</p></li>
+        <li><time>April 2017</time><p>Arizona-Vergleich: 4,65 Mio. $ Restitution, 10,6 % der Ergebnisse voided oder corrected.</p></li>
+        <li><time>März 2018</time><p>SEC-Klage und Vergleich; Holmes gibt Stimmrechtskontrolle ab.</p></li>
+        <li><time>September 2018</time><p>Theranos löst sich auf; rund 5 Mio. $ Restgeld; keine Chapter-11-Insolvenz.</p></li>
+        <li class="key"><time>3.1.2022</time><p>Schuldig in 4 Counts (Investoren); Freispruch in 4 Patientenvorwürfen; Mistrial in 3 Counts.</p></li>
+        <li><time>18.11.2022</time><p>135 Monate Haft, 3 Jahre supervised release, keine Geldstrafe.</p></li>
+        <li class="key"><time>30.5.2023</time><p>Haftantritt im FPC Bryan, Texas; BOP-Nr. 24965-111.</p></li>
+        <li><time>16.5.2023</time><p>Restitutionsanordnung: 452.047.268 $, gesamtschuldnerisch.</p></li>
+        <li><time>24.2.2025</time><p>Ninth Circuit bestätigt Verurteilung, Strafe und Restitution; Rehearing am 8.5.2025 abgelehnt.</p></li>
+        <li><time>12.2.2025</time><p>Erstes Haftinterview (People): „hell and torture“; „failure is not fraud“.</p></li>
+        <li><time>Mai 2025</time><p>NPR/NYT: Holmes berät Billy Evans bei Haemanthus; Firma sagt „zero involvement“.</p></li>
+        <li class="key"><time>26.3.2026</time><p>Strafe auf 123 Monate reduziert (Amendment 821); BOP-Prognose 22.2.2030.</p></li>
+        <li><time>16.1.2026</time><p>HHS Departmental Appeals Board bestätigt 90-jährige Exclusion.</p></li>
+        <li><time>6.9./16.10.2026</time><p>Film „You Can See Everything“ (Telluride/Kinostart); Holmes’ Selbstdarstellung wird Medienphänomen.</p></li>
+        <li><time>23.9.2026</time><p>BOP genehmigt Verlegung ins Halbwegsheim Austin Transitional Center am 23.8.2027.</p></li>
+        <li><time>5.10.2026</time><p>Supreme Court lehnt Balwanis Certiorari-Petition ab.</p></li>
+        <li class="key"><time>15.12.2026</time><p>BOP: FPC Bryan, Release-Prognose 22.2.2030; Gnadengesuch C335361 „pending“.</p></li>
+      </ol>
+    </section>
+
+    <!-- 12 -->
+    <section id="s12">
+      <h2><span class="num">12</span>Kommentar: Wie man sie lesen sollte</h2>
+      <p>Elizabeth Holmes ist keine Figur, die sich in ein Motiv auflösen lässt. Sie ist eine <strong>hochbegabte, kontrollierte, missionarische Persönlichkeit</strong>, die ihre Identität aus einer Erzählung baute – und die diese Erzählung so sehr liebte, dass sie die Realität dagegen eintauschte. Sie ist <strong>weder Dämon noch Opfer</strong>: Sie hat wissentlich getäuscht, aber nicht aus Geldgier; sie hat gelitten, aber nicht deshalb, weil sie unschuldig wäre; sie ist Produkt einer Kultur, die „fake it till you make it“ belohnte, und zugleich deren bewusste Akteurin.</p>
+      <p>Ihre Selbstauskünfte sind <strong>Daten über ihren Deutungsrahmen, nicht über die Fakten</strong>. Wer sie einschätzen will, muss ihre Handlungen, Dokumente und Muster prüfen – so wie es die Jury getan hat. Der Film <em>You Can See Everything</em> ist dabei keine Ausnahme: Er zeigt, wie sie sich selbst sieht, nicht, wie es war. Und er zeigt, dass ihre Fähigkeit, die Geschichte neu zu erzählen, ungebrochen ist.</p>
+      <p>Vielleicht ist das die eigentliche Pointe: Elizabeth Holmes hat ihr Leben lang an die Macht der Erzählung geglaubt. Vor Gericht hat sie verloren, weil die Dokumente eine andere Story erzählten. Aber die Erzählung ist noch nicht zu Ende – und sie arbeitet weiter daran.</p>
+    </section>
+
+    <!-- Quellen -->
+    <section id="quellen">
+      <details class="sources" id="quellenbox" open>
+        <summary>Quellen und Endnoten (63 Einträge, Abruf 15./16.12.2026)</summary>
+        <ol class="endnotes">
+          <li id="q1">LA Times, 16.10.2026, „The 10 biggest revelations of … You Can See Everything“ (Filmzitate Holmes). <a class="u" href="https://www.latimes.com/entertainment-arts/movies/story/2026-10-16/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-documentary-10-biggest-revelations" target="_blank" rel="noopener">latimes.com</a></li>
+          <li id="q2">Wikipedia „You Can See Everything“ (Stand 15.12.2026), mit Verweisen auf NYT 7.9.2026 und LA Times 16.10.2026; Fortune, 20.10.2026 (Fielder-Zitat). <a class="u" href="https://en.wikipedia.org/wiki/You_Can_See_Everything" target="_blank" rel="noopener">en.wikipedia.org</a></li>
+          <li id="q3">SEC-Klage v. Holmes/Theranos, 14.3.2018, Rn. 13–15; Fortune (Roger Parloff), 12.6.2014. <a class="u" href="https://www.sec.gov/files/litigation/complaints/2018/comp-pr2018-41-theranos-holmes.pdf" target="_blank" rel="noopener">sec.gov</a> · <a class="u" href="https://fortune.com/2014/06/12/theranos-blood-holmes/" target="_blank" rel="noopener">fortune.com</a></li>
+          <li id="q4">Fortune, 12.6.2014; The New Yorker (Ken Auletta), 15.12.2014. <a class="u" href="https://www.newyorker.com/magazine/2014/12/15/blood-simpler" target="_blank" rel="noopener">newyorker.com</a></li>
+          <li id="q5">Refinery29, 18.3.2019 (Carreyrou-Recherche zum Onkel); Carreyrou, „Bad Blood“, 2018. <a class="u" href="https://www.refinery29.com/en-us/2019/03/226938/who-elizabeth-holmes-uncle-died-cancer-true-story" target="_blank" rel="noopener">refinery29.com</a></li>
+          <li id="q6">Wired, 18.2.2014; The New Yorker, 15.12.2014 (TEDMED-Zitate). <a class="u" href="https://www.wired.com/2014/02/elizabeth-holmes-theranos/" target="_blank" rel="noopener">wired.com</a></li>
+          <li id="q7">The New Yorker, 15.12.2014.</li>
+          <li id="q8">US-Patent 7,291,497 B2 (Google Patents). <a class="u" href="https://patents.google.com/patent/US7291497B2/en" target="_blank" rel="noopener">patents.google.com</a></li>
+          <li id="q9">The New Yorker, 15.12.2014; Fortune, 12.6.2014.</li>
+          <li id="q10">Business Insider, 20.3.2019; Mercury News, 3.6.2019.</li>
+          <li id="q11">The New York Times (Amy Chozick), 7.5.2023. <a class="u" href="https://www.nytimes.com/2023/05/07/business/elizabeth-holmes-theranos-interview.html" target="_blank" rel="noopener">nytimes.com</a></li>
+          <li id="q12">Wikipedia „You Can See Everything“; The Independent, 9.5.2023 (Chozick-Zitat und Disput). <a class="u" href="https://www.independent.co.uk/arts-entertainment/tv/news/elizabeth-holmes-theranos-the-dropout-amanda-seyfried-b2335268.html" target="_blank" rel="noopener">independent.co.uk</a></li>
+          <li id="q13">Wired, 19.10.2026, „How Elizabeth Holmes Tricked WIRED—and Everyone Else“. <a class="u" href="https://www.wired.com/story/how-elizabeth-holmes-tricked-wired-and-everyone-else/" target="_blank" rel="noopener">wired.com</a></li>
+          <li id="q14">The Conversation, 19.11.2026 (Kate Kenny u. a., „Elizabeth Holmes went from a startup darling to powerful seductress“). <a class="u" href="https://theconversation.com/elizabeth-holmes-went-from-a-startup-darling-to-powerful-seductress-these-gendered-portrayals-profited-investors-296733" target="_blank" rel="noopener">theconversation.com</a></li>
+          <li id="q15">Trial Day 42 (7.12.2021), Cross-Examination; Ninth Circuit, 24.2.2025, S. 11–12. <a class="u" href="https://holmes.courtdaemon.com/trial/day/42/elizabeth-a-holmes-continued-5/" target="_blank" rel="noopener">holmes.courtdaemon.com</a></li>
+          <li id="q16">Vanity Fair, 6.9.2016; New York Magazine, 24.5.2018; Fortune, 23.1.2026. <a class="u" href="https://nymag.com/intelligencer/2018/05/john-carreyrous-new-book-on-silicon-valley-bad-blood.html" target="_blank" rel="noopener">nymag.com</a></li>
+          <li id="q17">Fortune, 15.10.2015, „Theranos’ board: Plenty of political connections, little relevant expertise“; NYT, 28.10.2015. <a class="u" href="https://fortune.com/2015/10/15/theranos-board-leadership/" target="_blank" rel="noopener">fortune.com</a></li>
+          <li id="q18">Ninth Circuit, 24.2.2025, U.S. v. Holmes, No. 22-10312, S. 10–14. <a class="u" href="https://cdn.ca9.uscourts.gov/datastore/opinions/2025/02/24/22-10312.pdf" target="_blank" rel="noopener">cdn.ca9.uscourts.gov</a></li>
+          <li id="q19">Ninth Circuit, S. 9–10; SEC-Klage Rn. 5, 36, 55; Cheung Day 7; Trial Day 42. <a class="u" href="https://holmes.courtdaemon.com/trial/day/7/erika-cheung-continued/" target="_blank" rel="noopener">holmes.courtdaemon.com</a></li>
+          <li id="q20">SEC-Klage Rn. 83–89; Ninth Circuit, S. 12–13.</li>
+          <li id="q21">Ninth Circuit, S. 12; Ars Technica, 20.10.2021 (Zeuge Daniel Edlin). <a class="u" href="https://arstechnica.com/tech-policy/2021/10/theranos-devices-ran-demo-apps-that-blocked-error-messages-during-investor-pitches/" target="_blank" rel="noopener">arstechnica.com</a></li>
+          <li id="q22">Ninth Circuit, S. 13–14; Trial Day 42; Walgreens-Pressemitteilung 12.6.2016. <a class="u" href="https://corporate.walgreens.com/news-and-stories/press-releases/2016/walgreens-terminates-relationship-with-theranos-will-be-closing-operations-at-all-40-theranos-wellness-centers-in-arizona/" target="_blank" rel="noopener">corporate.walgreens.com</a></li>
+          <li id="q23">Ninth Circuit, S. 13; SEC-Klage Rn. 65–68; Mattis-Zeugenaussage.</li>
+          <li id="q24">Ninth Circuit, S. 14; CNBC, 23.11.2021; SEC-Klage Rn. 51. <a class="u" href="https://www.cnbc.com/2021/11/23/elizabeth-holmes-admits-she-added-drugmakers-logos-to-theranos-reports.html" target="_blank" rel="noopener">cnbc.com</a></li>
+          <li id="q25">WSJDLive, 21.10.2015 (via Business Insider, 22.10.2015); Trial Day 42; Ninth Circuit, S. 11–12.</li>
+          <li id="q26">Final Verdict Form, ECF 1235 (3.1.2022); DOJ-Pressemitteilung 4.1.2022; Ninth Circuit, S. 15. <a class="u" href="https://storage.courtlistener.com/recap/gov.uscourts.cand.327949/gov.uscourts.cand.327949.1235.0.pdf" target="_blank" rel="noopener">courtlistener.com</a></li>
+          <li id="q27">Sentencing Transcript, 18.11.2022 (NPR/GPB, 23.11.2022). <a class="u" href="https://www.gpb.org/news/2022/11/23/read-what-judge-told-elizabeth-holmes-sending-her-prison-for-11-years" target="_blank" rel="noopener">gpb.org</a></li>
+          <li id="q28">FDA 510(k) K143236 (2.7.2015); FDA CLIA CW150009; Gangakhedkar Day 8. <a class="u" href="https://www.accessdata.fda.gov/cdrh_docs/reviews/K143236.pdf" target="_blank" rel="noopener">fda.gov</a></li>
+          <li id="q29">Ian Freckelton, Rezension von „Bad Blood“, Psychiatry, Psychology and Law 26(4), 2019, PMC6762173. <a class="u" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6762173/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov</a></li>
+          <li id="q30">ABC News, 5.1.2022 (Juror Wayne Kaatz); Final Verdict Form.</li>
+          <li id="q31">Fordham Now, 5.11.2026 (Barry Rosenfeld). <a class="u" href="https://now.fordham.edu/campus-and-community/is-elizabeth-holmes-a-psychopath-a-fordham-expert-weighs-in/" target="_blank" rel="noopener">now.fordham.edu</a></li>
+          <li id="q32">ABC News, 5.1.2022; eigene Zählung der Trial Days 40, 42, 43. <a class="u" href="https://abcnews.com/US/exclusive-juror-speaks-convicting-elizabeth-holmes/story?id=82082789" target="_blank" rel="noopener">abcnews.com</a></li>
+          <li id="q33">DOJ, 18.11.2022; Order on Sentencing, ECF 1712; Order on Restitution, ECF 1760.</li>
+          <li id="q34">ECF 1712; ECF 1760; Ninth Circuit, S. 16–17. <a class="u" href="https://storage.courtlistener.com/recap/gov.uscourts.cand.327949/gov.uscourts.cand.327949.1760.0.pdf" target="_blank" rel="noopener">courtlistener.com</a></li>
+          <li id="q35">Ninth Circuit, 24.2.2025; Amended Opinion, 22.12.2025. <a class="u" href="https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/22/23-1167.pdf" target="_blank" rel="noopener">cdn.ca9.uscourts.gov</a></li>
+          <li id="q36">Order Granting Motion for Modification of Sentence, ECF 1816 (26.3.2026); InvestmentNews, 31.3.2026. <a class="u" href="https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_18-cr-00258/pdf/USCOURTS-cand-5_18-cr-00258-32.pdf" target="_blank" rel="noopener">govinfo.gov</a></li>
+          <li id="q37">CNBC, 29.11.2021; TIME, 2.9.2021; NYT, 7.5.2023. <a class="u" href="https://www.cnbc.com/2021/11/29/elizabeth-holmes-details-abusive-relationship-with-sunny-balwani.html" target="_blank" rel="noopener">cnbc.com</a></li>
+          <li id="q38">ABC News, 5.1.2022; Business Insider, 7.1.2022; Sentencing Order 2023, S. 19–20.</li>
+          <li id="q39">DOJ, 7.12.2022; Supreme Court Docket No. 25-1330; BOP Inmate Locator, 15.12.2026. <a class="u" href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-1330.html" target="_blank" rel="noopener">supremecourt.gov</a></li>
+          <li id="q40">Fortune, 12.6.2014; Fortune, 17.12.2015 („How Theranos Misled Me“). <a class="u" href="https://fortune.com/2015/12/17/how-theranos-misled-me-elizabeth-holmes/" target="_blank" rel="noopener">fortune.com</a></li>
+          <li id="q41">Ioannidis, JAMA 2015; Diamandis, CCLM 2015; Kidd et al., J Clin Invest 2016. <a class="u" href="https://www.jci.org/articles/view/86318" target="_blank" rel="noopener">jci.org</a></li>
+          <li id="q42">CBS 60 Minutes, 20.5.2018; Final Verdict Form.</li>
+          <li id="q43">U.S. Sentencing Commission, Demographic Differences in Federal Sentencing, 14.11.2023; WSJ, 18.11.2022; Guardian, 7.12.2022.</li>
+          <li id="q44">The Conversation, 19.11.2026.</li>
+          <li id="q45">People, 12.2.2025. <a class="u" href="https://people.com/elizabeth-holmes-breaks-her-silence-in-first-interview-from-prison-it-s-been-hell-and-torture-exclusive-8789737" target="_blank" rel="noopener">people.com</a></li>
+          <li id="q46">People, 12.2.2025; New York Post, 12.2.2025. <a class="u" href="https://nypost.com/2025/02/12/business/elizabeth-holmes-talks-prison-life-hell-and-torture-in-first-interview-since-theranos-conviction/" target="_blank" rel="noopener">nypost.com</a></li>
+          <li id="q47">Fortune, 23.1.2026; People, 17.10.2026; CNN, 23.9.2026.</li>
+          <li id="q48">Fortune, 25.10.2026; NPR, 10.5.2025; Wired, 19.10.2026; ECF 1816.</li>
+          <li id="q49">BOP Inmate Locator; ABC News, 23.9.2026; DOJ Pardon Attorney, Case C335361; HHS DAB No. 3222 (16.1.2026). <a class="u" href="https://www.bop.gov/inmateloc/" target="_blank" rel="noopener">bop.gov</a> · <a class="u" href="https://abcnews.com/US/elizabeth-holmes-scheduled-move-halfway-house-august-2027/story?id=136698221" target="_blank" rel="noopener">abcnews.com</a></li>
+          <li id="q50">Wikipedia „You Can See Everything“; LA Times, 16.10.2026; Axios, 19.10.2026.</li>
+          <li id="q51">Ninth Circuit, 24.2.2025; Final Verdict Form.</li>
+          <li id="q52">Trial Day 42; Ninth Circuit, S. 10.</li>
+          <li id="q53">CNBC, 23.11.2021; Ninth Circuit, S. 14.</li>
+          <li id="q54">Final Verdict Form; Ninth Circuit, S. 15; DOJ, 7.12.2022.</li>
+          <li id="q55">SEC-Klage Rn. 12, 45–46.</li>
+          <li id="q56">ECF 1816; BOP; ABC News, 23.9.2026.</li>
+          <li id="q57">ABC News, 5.1.2022.</li>
+          <li id="q58">CNBC, 29.11.2021; TIME, 2.9.2021; Guardian, 7.12.2022.</li>
+          <li id="q59">U.S. Sentencing Commission 2023; WSJ, 18.11.2022; The Conversation, 19.11.2026.</li>
+          <li id="q60">LA Times, 16.10.2026; People, 12.2.2025.</li>
+          <li id="q61">Refinery29, 18.3.2019.</li>
+          <li id="q62">Recherchebericht „Theranos (2003–2018)“ vom 16.12.2026, Abschnitt 7.2 (Mythenliste) mit den dortigen Einzelquellen.</li>
+          <li id="q63">Fordham Now, 5.11.2026.</li>
+        </ol>
+      </details>
+
+      <div class="box note" style="margin-top:1.2rem">
+        <span class="tag">Methodik &amp; Grenzen</span>
+        <p>Dieser Text ist eine journalistische Synthese aus Gerichtsdokumenten, Behördenveröffentlichungen, peer-reviewten Studien und Presseberichten. Zitate aus dem Film <em>You Can See Everything</em> sind Berichten Dritter (u. a. LA Times) entnommen; das Filmtranskript lag nicht vor. Wo Quellen nur als Zusammenfassung oder Archivfassung zugänglich waren, ist dies kenntlich gemacht. Der Text ist keine Rechtsberatung und keine klinische Diagnose.</p>
+      </div>
+    </section>
+
+    <hr>
+
+  </div>
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Die Erfinderin ihrer selbst</strong> · Recherchestand: 16. Dezember 2026 · Einzeldatei, offline lesbar, ohne externe Abhängigkeiten.</p>
+    <p><strong>KI-Kennzeichnung:</strong> Die Podcast-Folge wurde mit einer KI-generierten Stimme (ElevenLabs Eleven v4) gesprochen. Transparenzhinweis nach Art. 50 Abs. 4 EU AI Act (VO (EU) 2024/1689).</p>
+    <p>Dieses Dokument darf unverändert weitergegeben und zitiert werden; Quellenangabe: „Die Erfinderin ihrer selbst – Elizabeth Holmes und die Akten“, Stand 16.12.2026.</p>
+    <p style="margin-bottom:0">Tastatur: <kbd>Alt</kbd>+<kbd>←</kbd>/<kbd>→</kbd> nicht belegt – aber <kbd>Tab</kbd> führt durch alle Links und Schaltflächen. Für PDF: „Druck / PDF“ oder <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>P</kbd>.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Nach oben">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var root=document.documentElement;
+  var bar=document.getElementById('progressBar');
+  var toTop=document.getElementById('toTop');
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2600);
+  }
+
+  /* Reading progress + back-to-top */
+  var ticking=false;
+  function onScroll(){
+    if(ticking) return;
+    ticking=true;
+    requestAnimationFrame(function(){
+      var h=document.documentElement;
+      var max=h.scrollHeight-h.clientHeight;
+      var p=max>0?Math.min(1,Math.max(0,h.scrollTop/max)):0;
+      bar.style.width=(p*100).toFixed(2)+'%';
+      if(h.scrollTop>700){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+      ticking=false;
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Theme */
+  var themeBtn=document.getElementById('themeBtn');
+  function currentTheme(){
+    var saved=null;
+    try{saved=localStorage.getItem('eh-theme');}catch(e){}
+    if(saved==='dark'||saved==='light') return saved;
+    return 'light';
+  }
+  function applyTheme(t){
+    root.setAttribute('data-theme',t);
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute('content', t==='dark' ? '#070b14' : '#13213d');
+  }
+  applyTheme(currentTheme());
+  themeBtn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    applyTheme(next);
+    try{localStorage.setItem('eh-theme',next);}catch(e){}
+    showToast(next==='dark'?'Dunkles Schema':'Helles Schema');
+  });
+
+  /* Copy */
+  async function copyText(text){
+    try{
+      if(navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); return true; }
+    }catch(e){}
+    try{
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.left='-9999px'; ta.style.top='0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      var ok=document.execCommand('copy'); document.body.removeChild(ta); return ok;
+    }catch(e){ return false; }
+  }
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',async function(){
+    var title='Die Erfinderin ihrer selbst – Elizabeth Holmes und die Akten';
+    var tldr=document.querySelector('.tldr');
+    var text=title+'\n\n'+(tldr?tldr.innerText.trim()+'\n\n':'')+'Vollständiges Dokument: '+location.href;
+    var ok=await copyText(text);
+    showToast(ok?'Zusammenfassung und Link kopiert':'Kopieren nicht möglich');
+  });
+
+  /* Share */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',async function(){
+    var title='Die Erfinderin ihrer selbst – Elizabeth Holmes und die Akten';
+    var text='Ein Aktenessay über Elizabeth Holmes, Theranos und die Frage, was von ihr bleibt.';
+    var url=location.href;
+    if(navigator.share){
+      try{ await navigator.share({title:title,text:text,url:url}); return; }catch(e){ if(e && e.name==='AbortError') return; }
+    }
+    var ok=await copyText(title+'\n'+text+'\n'+url);
+    showToast(ok?'Link kopiert – bereit zum Teilen':'Teilen nicht möglich');
+  });
+
+  /* Print */
+  document.getElementById('printBtn').addEventListener('click',function(){ window.print(); });
+  window.addEventListener('beforeprint',function(){
+    var d=document.getElementById('quellenbox'); if(d && !d.open) d.open=true;
+  });
+
+  /* Scroll spy for TOC */
+  var tocLinks=Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
+  var targets=tocLinks.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var map={};
+    tocLinks.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          tocLinks.forEach(function(a){a.classList.remove('active');});
+          var link=map[en.target.id]; if(link){link.classList.add('active');}
+        }
+      });
+    },{rootMargin:'-15% 0px -75% 0px',threshold:0});
+    targets.forEach(function(t){obs.observe(t);});
+  }
+
+  /* If a footnote target is opened, make sure sources are visible (already open by default) */
+  document.querySelectorAll('a.fn').forEach(function(a){
+    a.addEventListener('click',function(){
+      var box=document.getElementById('quellenbox'); if(box && !box.open) box.open=true;
+    });
+  });
+})();
+</script>
+</body>
+</html>

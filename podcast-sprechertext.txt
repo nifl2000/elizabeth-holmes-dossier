@@ -1,0 +1,173 @@
+[calm] Die Erfinderin ihrer selbst. Elizabeth Holmes, Theranos – und die Akten.
+
+„It is not a scam device.“
+
+Das ist einer der Sätze, die von dem Film „You Can See Everything“ bleiben. Elizabeth Holmes, einundvierzig Jahre alt, spricht in die Kamera. Auf die Frage, ob sie jemals gelogen habe, antwortet sie: „I don’t think so.“ Sie sagt, sie habe niemanden täuschen wollen. Was ihr vorgeworfen werde, sei eine Frage der Semantik. Ihre Worte seien „semantically misinterpreted“ worden.
+
+[pause]
+
+[matter-of-fact] Die Akten erzählen eine andere Geschichte. Und sie ist komplizierter als beide Bilder, die sich daraus ableiten lassen: die von Anfang an planende Betrügerin – und die verfolgte Visionärin.
+
+Willkommen. In den nächsten Minuten gehen wir durch die Unterlagen: durch das Urteil des Ninth Circuit, durch die SEC-Klage, durch FDA- und CMS-Berichte, durch Zeugenaussagen, durch ihre eigenen Worte. Wir trennen, was belegt ist. Was behauptet wird. Und was nur Mythos ist.
+
+[pause]
+
+Kapitel eins. Die Missionarin.
+
+Beginnen wir im Jahr zweitausenddrei. Elizabeth Holmes ist neunzehn, Studentin für Chemical Engineering in Stanford. Sie gründet ein Unternehmen, das zuerst „Real-Time Cures“ heißt und später „Theranos“. Ein Kunstwort aus „therapy“ und „diagnosis“.
+
+Die Gründungserzählung ist eine Geschichte von Bestimmung. Mit neun habe sie ihrem Vater geschrieben, sie wolle „etwas Neues entdecken, etwas, das die Menschheit nicht für möglich hielt“. Die Familie verehrte den erfinderischen Urgroßvater. Mit siebzehn zeichnete sie eine Zeitmaschine. Mit neun las sie „Moby Dick“. „I was probably, definitely, not normal“, sagte sie dem New Yorker.
+
+Eine andere Geschichte, die sie später erzählt, ist die vom Onkel, der an Krebs starb. Bei TEDMED, zweitausendvierzehn, schildert sie, wie die Krankheit plötzlich ins Gehirn und in die Knochen ging – und sie sich nicht verabschieden konnte. John Carreyrou hat später recherchiert: Der Onkel starb achtzehn Monate vor diesem Vortrag. Also lange nach der Theranos-Gründung. Und Holmes stand ihm nicht nahe. Die Geschichte ist eine Selbstlegitimation, die chronologisch nicht trägt.
+
+Belegt ist eine andere Motivation. Holmes sagte, sie habe Angst vor Nadeln gehabt. Als Kind sei sie bei Blutabnahmen ohnmächtig geworden. „I definitely am afraid of needles. It’s the only thing that actually scares me.“ Ob das echte Angst war oder eine nützliche Erzählung – das lässt sich nicht überprüfen. Aber es ist der Kern ihres Versprechens: Bluttest ohne Spritze. Aus wenigen Tropfen. Für alle. Überall.
+
+Ihre Mission war real. Und sie war total. „We see a world in which no one ever has to say: If only I’d known sooner. A world in which no one ever has to say goodbye too soon.“ Das ist die Sprache einer Gründerin. Aber auch die Sprache einer Predigerin.
+
+Und ein Detail, das gern übersehen wird: Ihr erstes Patent war nicht der Edison. Die Anmeldung vom elften September zweitausenddrei betraf ein tragbares Gerät zur Wirkstoffabgabe. Als Erfinder sind vier Namen genannt: Elizabeth A. Holmes, Shaunak Roy, John Howard und Chengwang Wang. Sie war nicht die einsame Erfinderin, als die sie inszeniert wurde.
+
+[pause]
+
+Kapitel zwei. Die Erfinderin ihrer selbst.
+
+[thoughtful] Zur Mission gehörte von Anfang an eine zweite Erfindung: Elizabeth Holmes, die Person.
+
+Sie trat in schwarzem Rollkragenpullover auf. Ließ ein Bildschirmfoto von Steve Jobs in ihrem Büro aufhängen. Kleidete sich wie er. Und sprach auf Bühnen mit einer tiefen Stimme. [calm] Der New Yorker beschrieb sie zweitausendvierzehn so: „In conversation, Holmes speaks in a near-whisper. Onstage, her voice drops an octave and takes on a formal instructional cadence.“
+
+Erst zweitausenddreiundzwanzig, in einem Interview mit der New York Times, spricht Holmes plötzlich mit ihrer natürlichen, höheren Stimme. Sie nennt sich „Liz“. Und sie räumt ein, dass die Persona nicht authentisch war.
+
+„I believed it would be how I would be good at business and taken seriously and not taken as a little girl, or a girl who didn’t have good technical ideas. Maybe people picked up on that not being authentic, since it wasn’t.“ Und dann der Satz, der umstritten ist: „They’re not playing me. They’re playing a character I created.“ Holmes und Evans bestreiten, dass sie ihn gesagt hat. Die Autorin Amy Chozick steht dazu.
+
+Der erste Satz ist der Schlüssel. Er zeigt, dass Holmes ihre Persona als Überlebensstrategie begriff – in einer männlich dominierten Tech-Welt. Die damalige Wired-Redakteurin Caitlin Roper sagte zweitausendsechsundzwanzig: „If she had not been a woman, I would have been less motivated.“
+
+Das ist keine Entschuldigung. Aber eine Erklärung. Holmes baute sich eine Identität, weil sie glaubte, die wahre Elizabeth würde nicht ernst genommen. Sie wurde zur „female reincarnation of the tech bro“ – und nach dem Absturz zur „seductress“, die Männer angeblich verführt und umgarnt habe. Beide Bilder sind Projektionen eines Umfelds, das eine junge, blonde, blauäugige Frau als Business-Ikone brauchte.
+
+Dass Holmes diese Projektion bediente, ist belegt. Dass sie daran glaubte, ist ihre eigene Aussage.
+
+[pause]
+
+Kapitel drei. Die Kontrolleurin.
+
+Theranos war von Anfang an ein Geheimnisunternehmen. „Trade secrets“ – Geschäftsgeheimnisse – war das Wort, mit dem Holmes erklärte, warum sie Investoren und Walgreens nicht sagte, dass die meisten Tests auf Fremdgeräten liefen.
+
+Das Unternehmen ließ Mitarbeiter Vertraulichkeitserklärungen unterschreiben. Es drohte mit Klagen. Es engagierte Anwälte, die Journalisten und Whistleblower unter Druck setzten. Der Anwalt David Boies saß zeitweise im Board und führte die Verteidigung gegen die Presse. Rupert Murdoch – Großinvestor und damaliger Eigentümer von News Corp, zu dem das Wall Street Journal gehört – lehnte Holmes’ Bitte ab, die Story zu stoppen.
+
+In dieser Kultur gab es keine echte interne Opposition. Der Board war mit ehemaligen Ministern und Generälen besetzt. George Shultz. Henry Kissinger. William Perry. Sam Nunn. James Mattis. Gary Roughead. Richard Kovacevich. Riley Bechtel. Aber ohne labormedizinische Kompetenz. Die Fortune schrieb zweitausendfünfzehn, der Board sei „für seine regulatorischen und gouvernementalen Verbindungen zusammengestellt, nicht für das Verständnis des Unternehmens oder seiner Technologie“. Die New York Times sprach von „bemerkenswert wenig Expertise im medizinischen Testwesen“.
+
+Holmes wählte die Mächtigen, nicht die Sachkundigen. Das war nicht nur Naivität. Es war eine Governance-Strategie. Wer die Welt regiert, regiert auch einen Aufsichtsrat.
+
+[pause]
+
+Kapitel vier. Die Lügen, die vor Gericht blieben.
+
+[matter-of-fact] Der Kern des Falls lässt sich in einem Satz zusammenfassen: Holmes wusste, dass das versprochene System nicht existierte – und sie verschwieg es. Nicht als einmalige Panne. Sondern als System.
+
+Der Ninth Circuit hat die Betrugsvorwürfe in sieben Kategorien zusammengefasst. Erstens: die technologische Leistungsfähigkeit. Theranos versprach mehr als zweihundert Tests aus wenigen Tropfen Blut. Auf dem Edison liefen insgesamt zwölf Assays. Ein Test pro Probe. Dreihundert Assays waren entwickelt, aber nie auf dem Edison eingesetzt. Der Großteil des Menüs lief auf modifizierten Siemens-Geräten oder extern. Holmes räumte im Prozess ein, dass das Gerät nur zwölf klinische Tests konnte – und dass sie es Investoren nicht sagte, weil es Geschäftsgeheimnisse seien.
+
+Zweitens: die Finanzen. Investoren wurden mit Prognosen von hundert Millionen Dollar Umsatz für zweitausendvierzehn konfrontiert. Und rund einer Milliarde Dollar für zweitausendfünfzehn. Tatsächlich erwirtschaftete Theranos zweitausendvierzehn etwas mehr als hunderttausend Dollar. Zweitausendzwölf und zweitausenddreizehn gab es keinen Umsatz. Sondern Verluste von siebenundfünfzig und zweiundneunzig Millionen Dollar. Im November zweitausenddreizehn lag die Firma bei fünfzehn Millionen Dollar Cash – und verbrannte ein bis zwei Millionen pro Woche.
+
+Drittens: die Demonstrationen. Bei Investorenbesuchen saßen Gäste vor einem Edison oder miniLab und glaubten, ihr Blut werde dort getestet. Tatsächlich lief das Gerät ein „null protocol“ – während die Proben heimlich auf Fremdgeräten analysiert wurden.
+
+Viertens: Walgreens. Holmes stellte die Partnerschaft als expandierend dar. Tatsächlich schrumpfte sie. Walgreens betrieb rund vierzig Wellness Center – nicht neunhundert. Auf die Frage, ob sie einem Investor neunhundert Standorte genannt habe, sagte Holmes: „I don’t remember that.“
+
+Fünftens: das Militär. In einer Audioaufnahme vom Dezember zweitausenddreizehn sagt Holmes, man habe „a lot of work for special operations command in the context of missions in remote areas“ geleistet. General Mattis sagte aus: Das Gerät sei nie im Feld, nie auf einem Medevac-Hubschrauber und nie bei Soldaten eingesetzt worden. Es gab eine Brandstudie – und drei Verträge über insgesamt rund dreihunderttausend Dollar.
+
+Sechstens: die Pharma-Validierung. Holmes klebte persönlich die Logos von Pfizer, GlaxoSmithKline und Schering-Plough auf Berichte, die Theranos selbst geschrieben hatte. Und beschrieb sie gegenüber Walgreens als „independent and technical validation“. Vertreter der Pharmafirmen sagten aus: Sie hätten weder validiert noch die Logos genehmigt. Holmes räumte das ein: „I wish I hadn’t done that.“
+
+Siebtens: die Fremdgeräte. Auf WSJDLive sagte Holmes am einundzwanzigsten Oktober zweitausendfünfzehn: „We have never used commercially available lab equipment for finger-stick based tests.“ Vor Gericht räumte sie ein: „Correct. We bought analyzers from third parties.“
+
+[pause]
+
+Die Jury verurteilte sie am dritten Januar zweitausendzweiundzwanzig in vier Counts. Eine Verschwörung. Drei Fälle von Wire Fraud gegen Investoren: Brian Grossman, Lisa Peterson, Daniel Mosley. Von den vier Patientenvorwürfen wurde sie freigesprochen. Das ist wichtig: Die Lüge, die das Gericht ihr nachwies, betraf nicht die individuellen Bluttestergebnisse. Es betraf die Investoren – und die Frage, ob sie wusste, dass das Versprechen falsch war.
+
+[calm] Richter Edward Davila sagte bei der Strafzumessung: „This is a fraud case where an exciting venture went forward with great expectations and hope, only to be dashed by untruth, misrepresentations, hubris, and plain lies.“ Und: „We know from the testimony of twenty-nine witnesses: Was not working. It didn’t work.“
+
+[pause]
+
+Kapitel fünf. Die Angeklagte.
+
+Im Prozess saß Holmes sieben Tage im Zeugenstand. In den drei Tagen ihres Kreuzverhörs fielen achtundvierzigmal „I don’t know“. Zweiunddreißigmal „I don’t remember“. Sechsundvierzigmal „I’m not sure“. In dreitausendhundertdreißig Antworten. Die Jury bewertete ihre Glaubwürdigkeit mit zwei von vier. Juror Wayne Kaatz nannte ihre Aussage „largely non credible“.
+
+Und zugleich sagte er: „She still believes in it. And we still believe she believes in it.“
+
+[pause]
+
+Das ist das präziseste Urteil über Holmes’ Innenleben, das wir haben. Die Jury glaubte ihr die Überzeugung. Und verurteilte sie wegen der Täuschung.
+
+Die Strafe: hundertfünfunddreißig Monate. Drei Jahre supervised release. Keine Geldstrafe. Vierhundertfünfzig Millionen Dollar Restitution, gesamtschuldnerisch mit Balwani. Der Ninth Circuit bestätigte am vierundzwanzigsten Februar zweitausendfünfundzwanzig Verurteilung, Strafe und Restitution. Am sechsundzwanzigsten März zweitausendsechsundzwanzig reduzierte Richter Davila die Strafe auf hundertdreiundzwanzig Monate – nach einer rückwirkenden Leitlinienänderung für Ersttäter. Zugleich schrieb er, die Milderung verringere „the enormity of Holmes’s crimes“ nicht.
+
+[pause]
+
+Kapitel sechs. Das Opfer und die Komplizin.
+
+Die schwierigste Figur in dieser Geschichte ist Sunny Balwani, Holmes’ ehemaliger Partner und COO. Sie lernten sich zweitausendzwei in Peking kennen. Sie war achtzehn. Er war siebenunddreißig. Und verheiratet. Die Beziehung wurde geheim gehalten. Balwani trat zweitausendneun offiziell in die Firma ein.
+
+Holmes sagte zweitausendeinundzwanzig aus, Balwani habe sie emotional und sexuell missbraucht. Sie kontrolliert. Und ihr gesagt, sie solle „die alte Elizabeth töten“ und eine „neue Elizabeth“ werden. Balwani bestreitet das kategorisch.
+
+Die Jury glaubte ihre Missbrauchsschilderung mehrheitlich. Hielt sie aber für rechtlich irrelevant. Eine Jurorin sprach von einem „sympathy ploy“. Holmes selbst sagte ausdrücklich: Balwani habe sie nicht gezwungen, die falschen Aussagen zu machen. Das Gericht stellte fest, die beiden hätten als „co-equals“ gehandelt.
+
+Balwani wurde in allen zwölf Anklagepunkten schuldig gesprochen – einschließlich der Patientenvorwürfe – und zu hundertfünfundfünfzig Monaten verurteilt. Der Supreme Court lehnte seine Petition am fünften Oktober zweitausendsechsundzwanzig ab. Die These, er sei der eigentliche Kopf gewesen und Holmes nur sein Opfer – die trägt das Urteil nicht. Die These, sie sei die alleinige Strippenzieherin gewesen – ebenfalls nicht. Es war eine Doppelspitze mit unterschiedlicher rechtlicher Verantwortung.
+
+[pause]
+
+Kapitel sieben. Vision, Selbsttäuschung, Kalkül.
+
+[thoughtful] War Holmes von Anfang an eine Betrügerin? Die Akten sprechen dagegen, dass sie zweitausenddrei geplant hatte, Investoren zu täuschen. Es gab einen realen technischen Kern: zwölf Edison-Assays. Ein FDA-geprüfter HSV-1-Test. Frühe GSK-Feasibility-Daten.
+
+Carreyrou selbst schrieb, es sei „unlikely that Holmes set out initially to defraud investors and to cause risk to patients“. Wahrscheinlicher sei, dass sie eine Vision hatte – und irgendwann begann, „to cut corners“.
+
+[matter-of-fact] Aber die Akten sprechen auch dagegen, dass es nur Selbsttäuschung war. Die Pharma-Logos. Das „null protocol“. Die Vertuschung der zwölf Tests. Die Geheimhaltung der Balwani-Beziehung. Das sind zu konkrete, zu instrumentelle Handlungen für eine reine Selbsttäuschung.
+
+Das plausibelste Modell ist ein Hybrid. Echte Anfangsüberzeugung. Hoher Druck von Geld, Partnern und Zeit. Schrittweise Grenzüberschreitung. Internalisierung des Narrativs. Und an entscheidenden Punkten bewusste Täuschung. Die Jury glaubte, dass Holmes an ihre Vision glaubte. Ihr Urteil besagt, dass sie die Falschheit konkreter gegenwärtiger Behauptungen kannte. Beides kann gleichzeitig wahr sein.
+
+[pause]
+
+Der forensische Psychologe Barry Rosenfeld sagte zweitausendsechsundzwanzig, er würde aus einer Dokumentation nie eine Diagnose stellen. Er hält Holmes für „exceptionally manipulative“. Ihr Lügen sei „goal-directed“. Er sieht Züge auf dem narzisstischen Spektrum – aber nicht die Kernmerkmale einer Psychopathie. Das ist eine Expertenmeinung. Keine Diagnose. Und sie passt zu dem Modell: kein Wahnsinn. Kein reiner Kalkül. Sondern eine kontrollierte, missionarische Frau, die ihre eigene Erzählung zur Realität erklärte.
+
+[pause]
+
+Kapitel acht. Die Medien und das Narrativ.
+
+Die Geschichte von Holmes ist auch eine Geschichte der Medien. Zweitausendvierzehn feierte die Fortune sie auf dem Cover als „This CEO is out for blood“. Wired, Forbes, Inc., der New Yorker: Ausnahmetalent. Die Fortune schrieb über „mehr als zweihundert Tests“, „all without the need for a syringe“. Ein Satz, den der Autor Roger Parloff im Dezember zweitausendfünfzehn in „How Theranos Misled Me“ als „whopping false statement“ bezeichnete.
+
+Frühe Zweifel gab es. John Ioannidis wies im Februar zweitausendfünfzehn in JAMA auf das Fehlen peer-reviewter Daten hin: „stealth research“. Eleftherios Diamandis schrieb im Mai zweitausendfünfzehn, die meisten Theranos-Behauptungen seien übertrieben. Die JCI-Studie von März zweitausendsechzehn zeigte signifikante Unterschiede zwischen Theranos und Quest sowie LabCorp. Die Fachwelt zweifelte früher als die Lifestyle- und Business-Presse.
+
+[matter-of-fact] Die Formel vom „größten Betrug in der Geschichte des Silicon-Valley-Booms“ stammt von 60 Minutes. Mai zweitausendachtzehn. Sie ist eine Medienzuspitzung. Juristisch wurde Holmes nur in vier von zwölf Counts schuldig gesprochen. Alle zum Investorenbetrug.
+
+Die Gender-Diskussion ist komplex. US-Statistiken zeigen: Frauen erhalten im Schnitt kürzere Freiheitsstrafen als Männer. Eine WSJ-Analyse von White-Collar-Fällen kam auf etwa die Hälfte der Männerstrafe. Im selben Fall erhielt Balwani hundertfünfundfünfzig Monate. Holmes hundertfünfunddreißig. Zugleich belegen Forschungen, dass Holmes’ Aufstieg und Fall von vergeschlechtlichten Narrativen strukturiert wurden: erst die „female Steve Jobs“. Dann die „seductress“. Ein sexistisches Strafmaß ist nicht belegt. Vergeschlechtlichte Medienbilder sind es.
+
+[pause]
+
+Kapitel neun. Die zweite Erfindung. Zweitausendfünfundzwanzig, zweitausendsechsundzwanzig.
+
+[calm] Im Februar zweitausendfünfundzwanzig gab Holmes der People ihr erstes Interview aus der Haft. Sie sagte: „It’s been hell and torture to be here.“ „I refused to plead guilty to crimes I did not commit. Theranos failed. But failure is not fraud.“ Und: „I truly did not think I would ever be convicted or found guilty.“
+
+Sie beschrieb ihren Haftalltag: einunddreißig Cent pro Stunde als Reentry Clerk. Law Clerk. Französischunterricht. Einmal pro Woche kognitive Verhaltenstherapie wegen PTSD. Sie schrieb einen Gesetzentwurf. Und sie hält an ihrer Unschuld fest.
+
+Ihr X-Account wird von Billy Evans mit Login und Vollmacht betrieben. Seit dem siebenundzwanzigsten September zweitausendsechsundzwanzig kennzeichnet der Account Posts, die von Holmes selbst stammen sollen, mit „-EAH“. Die Inhalte reichen von „The truth will set you free“ bis zu pro-Trump-Posts und dem Vorwurf der „weaponization of our justice system“.
+
+Evans gründete zweitausendzweiundzwanzig das Bluttest-Startup Haemanthus. Raman-Spektroskopie. Künstliche Intelligenz. Zunächst Veterinärmedizin. Das Unternehmen sammelte bis zu zwanzig Millionen Dollar ein – hat aber kein Produkt und keine veröffentlichte Validierung. Die Firma sagt, Holmes habe „zero involvement“. NPR und die New York Times berichteten, sie berate ihn aus der Haft. Im Strafminderungsverfahren verwies die Regierung darauf. Evans selbst nennt die Firma im Film „Theranos 2.0“.
+
+Rechtlich ist die Lage klar. Holmes befindet sich weiterhin in Haft. Die BOP-Prognose lautet zweiundzwanzigster Februar zweitausenddreißig. Die Verlegung ins Halbwegsheim Austin Transitional Center ist für den dreiundzwanzigsten August zweitausendsechsundzwanzig genehmigt. Ihr Gnadengesuch, Clemency Case C335361, ist seit zweitausendfünfundzwanzig „pending“. Eine Entscheidung ist bis Dezember zweitausendsechsundzwanzig nicht dokumentiert. Die HHS-OIG-Exclusion über neunzig Jahre wurde im Januar zweitausendsechsundzwanzig bestätigt.
+
+Der Film „You Can See Everything“ spielte bis Dezember zweitausendsechsundzwanzig mehr als hundertdreißig Millionen Dollar ein. Ein Medienphänomen. Er gibt Holmes erstmals seit Jahren wieder eine Bühne – nicht als Angeklagte. Sondern als Erzählerin ihrer eigenen Geschichte.
+
+[pause]
+
+Kapitel zehn. Was von ihr bleibt.
+
+Was belegt ist: Holmes hat bei Investoren in sieben Bereichen wissentlich getäuscht. Die Verurteilung in vier Counts ist rechtskräftig. Sie wusste, dass der Edison nur zwölf Assays konnte, und verschwieg es. Sie hat Pharma-Logos gefälscht und das eingeräumt. Sie wurde von den Patientenvorwürfen freigesprochen. Balwani wurde in allen Punkten schuldig gesprochen. Sie hat nie eigene Theranos-Aktien verkauft. Das Motiv war nicht reine Geldgier. Ihre Haftstrafe wurde zweitausendsechsundzwanzig von hundertfünfunddreißig auf hundertdreiundzwanzig Monate reduziert.
+
+Was umstritten ist: Ob sie ihre eigenen Lügen glaubte. Die Jury glaubte an ihre Überzeugung – nicht an ihre Unschuld. Ob Balwani sie missbrauchte. Die Jury glaubte ihr teilweise. Balwani bestreitet. Gerichtlich festgestellt ist es nicht. Ob sie stärker bestraft wurde, weil sie eine Frau ist. Die Daten sprechen dagegen. Die Medienbilder dafür. Und ob sie heute Reue empfindet – oder eine neue Strategie fährt. Der Film lässt beides offen.
+
+Was nicht belegt ist: die Krebs-Geschichte als Gründungsmotiv. „Neunhundert Millionen Dollar Vermögen“. „Vier Komma sieben Milliarden“. „Walmart-Ablehnung“. „NASA-Partnerschaft“. „Safeway-Investition“. „Kongressanhörung am sechzehnten Oktober zweitausendfünfzehn“. „Neun Millionen Dollar bei Auflösung“. „QC-Läufe gelöscht“. „Siemens-Ergebnisse umgeschrieben“. „K070989“. „Clinical Chemistry zweitausendfünfzehn“. „FDA-Warning-Letter“. „Zwei Komma null sieben Dollar Durchschnittspreis“. Und eine Diagnose wie „Psychopathin“ oder „Narzisstin“.
+
+[calm] Elizabeth Holmes ist keine Figur, die sich in ein Motiv auflösen lässt. Sie ist eine hochbegabte, kontrollierte, missionarische Persönlichkeit, die ihre Identität aus einer Erzählung baute. Und die diese Erzählung so sehr liebte, dass sie die Realität dagegen eintauschte. Sie ist weder Dämon noch Opfer. Sie hat wissentlich getäuscht – aber nicht aus Geldgier. Sie hat gelitten – aber nicht deshalb, weil sie unschuldig wäre. Sie ist Produkt einer Kultur, die „fake it till you make it“ belohnte. Und zugleich deren bewusste Akteurin.
+
+[matter-of-fact] Ihre Selbstauskünfte sind Daten über ihren Deutungsrahmen. Nicht über die Fakten. Wer sie einschätzen will, muss ihre Handlungen prüfen. Ihre Dokumente. Ihre Muster. So wie es die Jury getan hat. Der Film „You Can See Everything“ ist dabei keine Ausnahme. Er zeigt, wie sie sich selbst sieht. Nicht, wie es war. Und er zeigt, dass ihre Fähigkeit, die Geschichte neu zu erzählen, ungebrochen ist.
+
+Vielleicht ist das die eigentliche Pointe. Elizabeth Holmes hat ihr Leben lang an die Macht der Erzählung geglaubt. Vor Gericht hat sie verloren, weil die Dokumente eine andere Story erzählten. Aber die Erzählung ist noch nicht zu Ende. Und sie arbeitet weiter daran.
+
+[pause]
+
+[calm] Das war „Die Erfinderin ihrer selbst“. Ein Aktenessay über Elizabeth Holmes, Theranos und die Frage, was von ihr bleibt. Grundlage: das Urteil des Ninth Circuit, die SEC-Klage, FDA- und CMS-Dokumente, Zeugenaussagen und Interviews. Recherchestand: sechzehnter Dezember zweitausendsechsundzwanzig. Danke fürs Zuhören.
